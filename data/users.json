@@ -1,0 +1,10 @@
+[
+  {
+    "id": "usr_admin_001",
+    "email": "admin@zavi.build",
+    "passwordHash": "$2b$10$o/D0nH66xeqQkx9qfJiUnegx.pXzEzd8uMEVTT7fvMIr5p8TEwYpS",
+    "role": "admin",
+    "name": "Zavi Admin",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]

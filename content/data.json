@@ -1,0 +1,735 @@
+{
+  "site": {
+    "title": "Diana Ramirez — Senior Marketing Manager",
+    "tagline": "Destination Marketing & Partnerships",
+    "seoTitle": "Diana Ramirez | Destination Marketing & Partnerships",
+    "seoDescription": "Senior Marketing Manager specialising in destination marketing, global partnerships and high-impact sponsorship activations — from Visit Qatar's global campaigns to Formula 1, PSG and David Beckham.",
+    "ogImage": "/assets/img/vq-london-wtm-campaign-launch.jpg",
+    "theme": {
+      "ink": "#0b0a08",
+      "ink2": "#14110d",
+      "bone": "#ece7dd",
+      "boneDim": "#9a9182",
+      "paper": "#f4efe6",
+      "gold": "#c9a25e"
+    },
+    "social": {
+      "email": "dianamarie.ramirez@gmail.com",
+      "whatsapp": "+974 6628 7219",
+      "linkedin": "",
+      "instagram": ""
+    }
+  },
+  "nav": {
+    "wordmark": "DIANA RAMIREZ",
+    "links": [
+      {
+        "index": "01",
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "index": "02",
+        "label": "Work",
+        "href": "#work"
+      },
+      {
+        "index": "03",
+        "label": "Films",
+        "href": "#films"
+      },
+      {
+        "index": "04",
+        "label": "Partnerships",
+        "href": "#partnerships"
+      },
+      {
+        "index": "05",
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "cta": {
+      "label": "Let's connect",
+      "href": "mailto:dianamarie.ramirez@gmail.com"
+    },
+    "clock": {
+      "label": "DOH",
+      "timezone": "Asia/Qatar"
+    }
+  },
+  "hero": {
+    "eyebrow": "Diana Ramirez — Senior Marketing Manager",
+    "lines": [
+      {
+        "text": "Destination",
+        "accent": false,
+        "italic": false
+      },
+      {
+        "text": "Marketing",
+        "accent": false,
+        "italic": false
+      },
+      {
+        "text": "& Partnerships",
+        "accent": true,
+        "italic": true
+      }
+    ],
+    "description": "Building brands that move people — from shaping Qatar's global tourism narrative to orchestrating high-impact partnerships and sponsorship activations on the world stage.",
+    "tags": [
+      "Visit Qatar",
+      "Formula 1",
+      "PSG",
+      "MotoGP",
+      "FIFA",
+      "David Beckham"
+    ],
+    "stats": [
+      {
+        "value": "8+",
+        "label": "Years in marketing"
+      },
+      {
+        "value": "15+",
+        "label": "Major partnerships"
+      }
+    ],
+    "availability": {
+      "text": "Available for senior roles",
+      "active": true
+    },
+    "videos": [
+      {
+        "id": "v1",
+        "label": "Global Campaign",
+        "src": "/assets/video/hero-global-campaign.mp4",
+        "poster": "/assets/poster/hero-global-campaign.jpg"
+      },
+      {
+        "id": "v2",
+        "label": "Live Activations",
+        "src": "/assets/video/hero-on-set.mp4",
+        "poster": "/assets/poster/hero-on-set.jpg"
+      },
+      {
+        "id": "v3",
+        "label": "On Production",
+        "src": "/assets/video/hero-shop-qatar.mp4",
+        "poster": "/assets/poster/hero-shop-qatar.jpg"
+      }
+    ],
+    "scrollLabel": "Scroll"
+  },
+  "ticker": {
+    "items": [
+      "Destination Marketing",
+      "Visit Qatar",
+      "Formula 1",
+      "PSG Sponsorship",
+      "David Beckham Campaign",
+      "FIFA World Cup 2022",
+      "MotoGP",
+      "Geneva Motor Show",
+      "BBC · CNN · Condé Nast",
+      "Global Campaign Strategy"
+    ]
+  },
+  "about": {
+    "no": "01",
+    "label": "About",
+    "heading": "The story.",
+    "lead": "Eight years turning culture into brand equity — across hospitality, destination marketing and global sponsorship.",
+    "quote": "Marketing that earns attention isn't loud — it's precise, culturally fluent, and built on genuine partnerships that create long-term brand equity.",
+    "portrait": "/assets/img/headshot.jpg",
+    "timeline": [
+      {
+        "id": "t1",
+        "period": "2020 — Present",
+        "role": "Marketing Manager",
+        "company": "Visit Qatar / Qatar Tourism",
+        "description": "Pioneered Qatar's first global tourism campaign and the landmark Piccadilly Circus takeover at World Travel Market 2021, ahead of the FIFA World Cup 2022.",
+        "highlight": "F1 · MotoGP · PSG · Geneva Motor Show · David Beckham · BBC · CNN · Discovery · Sky · Condé Nast · Wanderlust"
+      },
+      {
+        "id": "t2",
+        "period": "2016 — 2020",
+        "role": "Marketing Executive",
+        "company": "InterContinental Doha Beach & Spa ",
+        "description": "Full-stack marketing across PR, content, events and restaurant launches, with coverage in Gulf Times, Time Out Doha and Harper's Bazaar Qatar.",
+        "highlight": "Best Restaurant · Best Bar · Best Newcomer awards"
+      }
+    ]
+  },
+  "expertise": {
+    "no": "02",
+    "label": "Expertise",
+    "heading": "What I bring.",
+    "intro": "A full-stack marketing skillset built from high-stakes, high-visibility campaigns and world-class sponsorship activations.",
+    "items": [
+      {
+        "id": "e1",
+        "no": "01",
+        "title": "Destination Marketing",
+        "description": "Integrated campaigns that position places, build aspiration and shift global perception of a destination."
+      },
+      {
+        "id": "e2",
+        "no": "02",
+        "title": "Partnerships & Sponsorships",
+        "description": "End-to-end strategy across sport, luxury and lifestyle — from negotiation through activation and optimisation."
+      },
+      {
+        "id": "e3",
+        "no": "03",
+        "title": "Campaign Strategy",
+        "description": "Multi-channel campaign development grounded in audience insight and cultural relevance."
+      },
+      {
+        "id": "e4",
+        "no": "04",
+        "title": "Creative Direction",
+        "description": "Visual and narrative direction for film, photography and digital — including on-set production."
+      },
+      {
+        "id": "e5",
+        "no": "05",
+        "title": "PR & Communications",
+        "description": "Media strategy, press relations, reputation management and travel-trade media."
+      },
+      {
+        "id": "e6",
+        "no": "06",
+        "title": "Content & Media Partnerships",
+        "description": "Broadcast and editorial partnerships with global titles — BBC, CNN, Discovery, Sky and Condé Nast."
+      }
+    ]
+  },
+  "work": {
+    "no": "03",
+    "label": "Selected Work",
+    "heading": "The work.",
+    "intro": "Flagship campaigns and activations in destination marketing and global sponsorship for Visit Qatar.",
+    "projects": [
+      {
+        "id": "w1",
+        "no": "01",
+        "title": "Experience a World Beyond",
+        "period": "2021",
+        "role": "Global campaign launch",
+        "description": "Qatar's pivotal global campaign went live across 17+ countries — from digital to iconic OOH at London's Piccadilly Circus and New York's Times Square — in the lead-up to the FIFA World Cup 2022.",
+        "tags": [
+          "Global Campaign",
+          "OOH / Piccadilly",
+          "WTM London"
+        ],
+        "image": "/assets/img/vq-london-wtm-campaign-launch.jpg",
+        "gallery": [
+          "/assets/img/vq-campaign-launch-2021.jpg",
+          "/assets/img/vq-london-wtm-campaign-launch.jpg"
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=Tyt3rT9HbBs",
+        "reel": "",
+        "featured": true
+      },
+      {
+        "id": "w2",
+        "no": "02",
+        "title": "Formula 1 Qatar Grand Prix",
+        "period": "2021 & 2023",
+        "role": "Marketing & partnership activation lead",
+        "description": "Led marketing and partnership activation for Qatar's debut F1 Grand Prix and its 2023 return — LED and trackside branding, digital campaigns, press engagement and VIP hospitality.",
+        "tags": [
+          "Sports Marketing",
+          "Event Marketing",
+          "Visit Qatar"
+        ],
+        "image": "/assets/img/vq-first-f1-in-qatar.jpg",
+        "gallery": [
+          "/assets/img/vq-f1-campaign-launch-2021.jpg",
+          "/assets/img/vq-first-f1-in-qatar.jpg"
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=vnkKd1AbPqg",
+        "reel": "/assets/video/reel-f1.mp4",
+        "featured": false
+      },
+      {
+        "id": "w3",
+        "no": "03",
+        "title": "Paris Saint-Germain Partnership",
+        "period": "2021 — Present",
+        "role": "Activation lead, then strategic support",
+        "description": "LED stadium activations, player image campaigns, email marketing and workshop programming — plus inventive content series shot between Paris and Doha.",
+        "tags": [
+          "PSG Stadium Activation",
+          "Sports Sponsorship"
+        ],
+        "image": "/assets/img/vq-psg-shoot.jpg",
+        "gallery": [
+          "/assets/img/vq-psg-shoot.jpg"
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=V2nAMuZ-yT0",
+        "reel": "/assets/video/reel-psg.mp4",
+        "featured": false
+      },
+      {
+        "id": "w4",
+        "no": "04",
+        "title": "David Beckham — Qatar Stopover",
+        "period": "2021 — 2022",
+        "role": "Ambassador film production",
+        "description": "The first-ever Beckham stopover campaign for Visit Qatar — on-set filming, concept alignment and market rollout leveraging Qatar's partnership with the football legend.",
+        "tags": [
+          "Ambassador Film",
+          "Stopover Campaign"
+        ],
+        "image": "/assets/img/vq-david-b.-campaign.jpg",
+        "gallery": [
+          "/assets/img/vq-david-b.-campaign.jpg"
+        ],
+        "videoUrl": "https://www.youtube.com/watch?v=f2P_w_htUpw",
+        "reel": "",
+        "featured": false
+      },
+      {
+        "id": "w5",
+        "no": "05",
+        "title": "L'Arc de Triomphe Activation",
+        "period": "2021",
+        "role": "OOH & influencer activation",
+        "description": "A striking Visit Qatar takeover in the heart of Paris — LED advertising and influencer programming around one of France's most iconic landmarks.",
+        "tags": [
+          "OOH France",
+          "Influencer",
+          "Activation"
+        ],
+        "image": "/assets/img/vq-l-arc-de-triomphe-activation-france.jpg",
+        "gallery": [
+          "/assets/img/vq-larc-de-triomphe.jpg",
+          "/assets/img/vq-larc-de-triomphe-influencers.jpg",
+          "/assets/img/vq-led-ads-in-france.jpg"
+        ],
+        "videoUrl": "",
+        "reel": "",
+        "featured": false
+      },
+      {
+        "id": "w6",
+        "no": "06",
+        "title": "Restaurant Brand Launches",
+        "period": "2016 — 2020",
+        "role": "Integrated marketing & PR",
+        "description": "Brand launches for La Mar and Manko Doha at InterContinental — integrated PR, influencer, social and event campaigns that earned Best Restaurant, Best Bar and Best Newcomer.",
+        "tags": [
+          "F&B Marketing",
+          "Award Campaigns",
+          "PR"
+        ],
+        "image": "/assets/img/icd-manko-launch.jpg",
+        "gallery": [
+          "/assets/img/icd-manko-launch.jpg",
+          "/assets/img/icd-manko-launch-p2.jpg",
+          "/assets/img/icd-awards.jpg"
+        ],
+        "videoUrl": "",
+        "reel": "/assets/video/reel-press.mp4",
+        "featured": false
+      }
+    ]
+  },
+  "films": {
+    "no": "04",
+    "label": "Campaign Films",
+    "heading": "On film.",
+    "intro": "A selection of broadcast and digital campaign films produced and activated across markets.",
+    "items": [
+      {
+        "id": "f1",
+        "title": "Experience a World Beyond",
+        "client": "Visit Qatar",
+        "year": "2021",
+        "youtube": "https://www.youtube.com/watch?v=Tyt3rT9HbBs",
+        "poster": "/assets/poster/hero-global-campaign.jpg"
+      },
+      {
+        "id": "f2",
+        "title": "David Beckham — Stopover",
+        "client": "Visit Qatar",
+        "year": "2022",
+        "youtube": "https://www.youtube.com/watch?v=f2P_w_htUpw",
+        "poster": "/assets/img/vq-david-b.-campaign.jpg"
+      },
+      {
+        "id": "f3",
+        "title": "F1 Qatar Grand Prix",
+        "client": "Visit Qatar",
+        "year": "2024",
+        "youtube": "https://www.youtube.com/watch?v=vnkKd1AbPqg",
+        "poster": "/assets/poster/reel-f1.jpg"
+      },
+      {
+        "id": "f4",
+        "title": "Geneva International Motor Show",
+        "client": "Visit Qatar",
+        "year": "2023",
+        "youtube": "https://www.youtube.com/watch?v=qp1NGeIeNZs",
+        "poster": "/assets/img/vq-led-ads-in-france.jpg"
+      },
+      {
+        "id": "f5",
+        "title": "PSG × Qatar",
+        "client": "Visit Qatar",
+        "year": "2023",
+        "youtube": "https://www.youtube.com/watch?v=V2nAMuZ-yT0",
+        "poster": "/assets/poster/reel-psg.jpg"
+      },
+      {
+        "id": "f6",
+        "title": "Winter in Qatar",
+        "client": "Visit Qatar",
+        "year": "2023",
+        "youtube": "https://www.youtube.com/watch?v=rbULVU6fz8U",
+        "poster": "/assets/img/vq-chefs-of-qatar.jpg"
+      },
+      {
+        "id": "f7",
+        "title": "CNN — Education in Qatar",
+        "client": "Visit Qatar × CNN",
+        "year": "2021",
+        "youtube": "https://www.youtube.com/watch?v=XYrgE3Dj2X8",
+        "poster": "/assets/img/vq-work-photoshoot.jpg"
+      },
+      {
+        "id": "f8",
+        "title": "Qatar International Food Festival",
+        "client": "Visit Qatar",
+        "year": "2023",
+        "youtube": "https://www.youtube.com/watch?v=exV1GCDvxQ4",
+        "poster": "/assets/img/vq-chefs-of-qatar.jpg"
+      }
+    ]
+  },
+  "partnerships": {
+    "no": "05",
+    "label": "Partnerships",
+    "heading": "Partners & brands.",
+    "intro": "A selection of the organisations and brands partnered with across sport, media and lifestyle.",
+    "groups": [
+      {
+        "id": "g1",
+        "category": "Sports & Events",
+        "partners": [
+          {
+            "name": "Formula 1",
+            "note": "Qatar Grand Prix debut (2021) & return (2023) — full activation lead"
+          },
+          {
+            "name": "FIFA",
+            "note": "FIFA World Cup Qatar 2022 — destination marketing alignment"
+          },
+          {
+            "name": "Paris Saint-Germain / UEFA",
+            "note": "PSG × Visit Qatar stadium & digital sponsorship activation"
+          },
+          {
+            "name": "MotoGP",
+            "note": "Qatar MotoGP — on-ground activation & content production"
+          },
+          {
+            "name": "Geneva Intl Motor Show",
+            "note": "GIMS Qatar — partnership lead & ongoing optimisation"
+          },
+          {
+            "name": "David Beckham",
+            "note": "Individual ambassador — Qatar Stopover campaign production"
+          }
+        ]
+      },
+      {
+        "id": "g2",
+        "category": "Media & Content",
+        "partners": [
+          {
+            "name": "BBC",
+            "note": "Broadcast content partnership for Qatar destination storytelling"
+          },
+          {
+            "name": "CNN",
+            "note": "International broadcast content and campaign integration"
+          },
+          {
+            "name": "Discovery",
+            "note": "Destination documentary and branded-content partnership"
+          },
+          {
+            "name": "Sky",
+            "note": "Sports and travel content partnership across the UK market"
+          },
+          {
+            "name": "Condé Nast",
+            "note": "Luxury travel editorial partnership across titles"
+          },
+          {
+            "name": "Wanderlust",
+            "note": "Travel-media editorial and destination feature campaigns"
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "no": "06",
+    "label": "Contact",
+    "introLines": [
+      "Open to senior marketing roles in destination,",
+      "tourism, luxury and lifestyle."
+    ],
+    "typewriter": "Wherever strategy meets culture and partnerships create impact — let's talk.",
+    "pills": [
+      {
+        "id": "p1",
+        "label": "Email",
+        "value": "dianamarie.ramirez@gmail.com",
+        "href": "mailto:dianamarie.ramirez@gmail.com",
+        "type": "mail"
+      },
+      {
+        "id": "p2",
+        "label": "WhatsApp",
+        "value": "+974 6628 7219",
+        "href": "https://wa.me/97466287219",
+        "type": "link"
+      },
+      {
+        "id": "p3",
+        "label": "Copy email",
+        "value": "dianamarie.ramirez@gmail.com",
+        "href": "",
+        "type": "copy"
+      }
+    ],
+    "location": "Doha, Qatar — ready to relocate",
+    "availability": "Immediately available",
+    "focus": [
+      "Tourism",
+      "Destination",
+      "Luxury",
+      "Lifestyle"
+    ],
+    "bgVideo": "/assets/video/hero-shop-qatar.mp4",
+    "bgPoster": "/assets/poster/hero-shop-qatar.jpg"
+  },
+  "footer": {
+    "copy": "© 2026 — Diana Ramirez",
+    "tagline": "Destination Marketing · Partnerships · Strategy",
+    "note": "Doha, Qatar"
+  },
+  "media": [
+    {
+      "id": "m-head",
+      "type": "image",
+      "url": "/assets/img/headshot.jpg",
+      "name": "Headshot"
+    },
+    {
+      "id": "m1",
+      "type": "video",
+      "url": "/assets/video/hero-global-campaign.mp4",
+      "name": "Hero — Global Campaign"
+    },
+    {
+      "id": "m2",
+      "type": "video",
+      "url": "/assets/video/hero-on-set.mp4",
+      "name": "Hero — Live Activations"
+    },
+    {
+      "id": "m3",
+      "type": "video",
+      "url": "/assets/video/hero-shop-qatar.mp4",
+      "name": "Hero — On Production"
+    },
+    {
+      "id": "m4",
+      "type": "video",
+      "url": "/assets/video/reel-f1.mp4",
+      "name": "Reel — F1"
+    },
+    {
+      "id": "m5",
+      "type": "video",
+      "url": "/assets/video/reel-psg.mp4",
+      "name": "Reel — PSG"
+    },
+    {
+      "id": "m6",
+      "type": "video",
+      "url": "/assets/video/reel-shoot.mp4",
+      "name": "Reel — Shoot"
+    },
+    {
+      "id": "m7",
+      "type": "video",
+      "url": "/assets/video/reel-press.mp4",
+      "name": "Reel — Press"
+    },
+    {
+      "id": "i1",
+      "type": "image",
+      "url": "/assets/img/vq-london-wtm-campaign-launch.jpg",
+      "name": "WTM London Launch"
+    },
+    {
+      "id": "i2",
+      "type": "image",
+      "url": "/assets/img/vq-campaign-launch-2021.jpg",
+      "name": "Campaign Launch 2021"
+    },
+    {
+      "id": "i3",
+      "type": "image",
+      "url": "/assets/img/vq-first-f1-in-qatar.jpg",
+      "name": "First F1 in Qatar"
+    },
+    {
+      "id": "i4",
+      "type": "image",
+      "url": "/assets/img/vq-f1-campaign-launch-2021.jpg",
+      "name": "F1 Campaign Launch"
+    },
+    {
+      "id": "i5",
+      "type": "image",
+      "url": "/assets/img/vq-psg-shoot.jpg",
+      "name": "PSG Shoot"
+    },
+    {
+      "id": "i6",
+      "type": "image",
+      "url": "/assets/img/vq-david-b.-campaign.jpg",
+      "name": "David Beckham Campaign"
+    },
+    {
+      "id": "i7",
+      "type": "image",
+      "url": "/assets/img/vq-l-arc-de-triomphe-activation-france.jpg",
+      "name": "L'Arc de Triomphe Activation"
+    },
+    {
+      "id": "i8",
+      "type": "image",
+      "url": "/assets/img/vq-larc-de-triomphe.jpg",
+      "name": "L'Arc de Triomphe"
+    },
+    {
+      "id": "i9",
+      "type": "image",
+      "url": "/assets/img/vq-larc-de-triomphe-influencers.jpg",
+      "name": "L'Arc de Triomphe Influencers"
+    },
+    {
+      "id": "i10",
+      "type": "image",
+      "url": "/assets/img/vq-led-ads-in-france.jpg",
+      "name": "LED Ads in France"
+    },
+    {
+      "id": "i11",
+      "type": "image",
+      "url": "/assets/img/vq-first-motogp-photoshoot-2021.jpg",
+      "name": "First MotoGP Photoshoot"
+    },
+    {
+      "id": "i12",
+      "type": "image",
+      "url": "/assets/img/vq-motogp-interview-maverick-vinales.jpg",
+      "name": "MotoGP — Maverick Viñales"
+    },
+    {
+      "id": "i13",
+      "type": "image",
+      "url": "/assets/img/vq-chefs-of-qatar.jpg",
+      "name": "Chefs of Qatar"
+    },
+    {
+      "id": "i14",
+      "type": "image",
+      "url": "/assets/img/vq-one-championship.jpg",
+      "name": "ONE Championship"
+    },
+    {
+      "id": "i15",
+      "type": "image",
+      "url": "/assets/img/vq-rcb-shoot-india.jpg",
+      "name": "RCB Shoot — India"
+    },
+    {
+      "id": "i16",
+      "type": "image",
+      "url": "/assets/img/vq-work-photoshoot.jpg",
+      "name": "Work Photoshoot"
+    },
+    {
+      "id": "i17",
+      "type": "image",
+      "url": "/assets/img/vq-shop-qatar.jpg",
+      "name": "Shop Qatar"
+    },
+    {
+      "id": "i18",
+      "type": "image",
+      "url": "/assets/img/icd-manko-launch.jpg",
+      "name": "Manko Launch"
+    },
+    {
+      "id": "i19",
+      "type": "image",
+      "url": "/assets/img/icd-manko-launch-p2.jpg",
+      "name": "Manko Launch 2"
+    },
+    {
+      "id": "i20",
+      "type": "image",
+      "url": "/assets/img/icd-awards.jpg",
+      "name": "ICD Awards"
+    },
+    {
+      "id": "i21",
+      "type": "image",
+      "url": "/assets/img/icd-magazine-feature.jpg",
+      "name": "Magazine Feature"
+    },
+    {
+      "id": "i22",
+      "type": "image",
+      "url": "/assets/img/icd-newspaper-feature.jpg",
+      "name": "Newspaper Feature"
+    },
+    {
+      "id": "i23",
+      "type": "image",
+      "url": "/assets/img/icd-insta-feature.jpg",
+      "name": "Instagram Feature"
+    },
+    {
+      "id": "i24",
+      "type": "image",
+      "url": "/assets/img/icd-colleague-training.jpg",
+      "name": "Colleague Training"
+    },
+    {
+      "id": "i25",
+      "type": "image",
+      "url": "/assets/img/icd-shoot-in-progress.jpg",
+      "name": "Shoot in Progress"
+    },
+    {
+      "id": "i26",
+      "type": "image",
+      "url": "/assets/img/icd-spa-awards.jpg",
+      "name": "Spa Awards"
+    }
+  ],
+  "pages": []
+}

@@ -1,0 +1,138 @@
+{
+  "id": "diana",
+  "name": "Diana Ramirez Portfolio",
+  "slug": "diana",
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-06-10T00:00:00.000Z",
+  "theme": {
+    "colors": {
+      "primary": "#b8935a",
+      "secondary": "#1c1a16",
+      "background": "#f5f0e6",
+      "surface": "rgba(28,26,22,0.04)",
+      "text": "#1c1a16",
+      "textMuted": "#8c8070",
+      "accent": "#b8935a",
+      "dark": "#111008"
+    },
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Inter"
+    },
+    "borderRadius": "2px"
+  },
+  "pages": [
+    {
+      "id": "page_home",
+      "name": "Home",
+      "slug": "/",
+      "seoTitle": "Diana Ramirez | Senior Marketing Manager — Destination Marketing & Partnerships",
+      "seoDescription": "Senior Marketing Manager specialising in destination marketing, global partnerships, and high-impact brand campaigns.",
+      "visible": true,
+      "sections": [
+        {
+          "id": "sec_hero",
+          "type": "hero",
+          "label": "Hero",
+          "visible": true,
+          "background": { "type": "color", "value": "#f5f0e6" },
+          "padding": { "top": 128, "bottom": 80, "left": 32, "right": 32 },
+          "maxWidth": 1280,
+          "elements": [
+            { "id": "el_stat1", "type": "stat", "content": { "value": "8+", "label": "Years in marketing" }, "styles": {} },
+            { "id": "el_stat2", "type": "stat", "content": { "value": "15+", "label": "Major partnerships" }, "styles": {} },
+            { "id": "el_h1a", "type": "heading", "content": { "text": "Destination", "level": "1" }, "styles": { "fontFamily": "Cormorant Garamond", "fontSize": "clamp(3.5rem,8vw,7.5rem)", "fontWeight": "700", "color": "#1c1a16", "lineHeight": "0.92", "letterSpacing": "-0.02em" } },
+            { "id": "el_h1b", "type": "heading", "content": { "text": "Marketing", "level": "1" }, "styles": { "fontFamily": "Cormorant Garamond", "fontSize": "clamp(3.5rem,8vw,7.5rem)", "fontWeight": "700", "color": "#1c1a16", "lineHeight": "0.92", "letterSpacing": "-0.02em" } },
+            { "id": "el_h1c", "type": "heading", "content": { "text": "& Partnerships", "level": "1" }, "styles": { "fontFamily": "Cormorant Garamond", "fontSize": "clamp(3.5rem,8vw,7.5rem)", "fontWeight": "300", "fontStyle": "italic", "color": "#b8935a", "lineHeight": "0.92", "letterSpacing": "-0.02em" } },
+            { "id": "el_tags", "type": "paragraph", "content": { "text": "Visit Qatar · Destination Marketing · Partnerships · F1 · MotoGP · FIFA" }, "styles": { "fontSize": "12px", "color": "#8c8070", "fontFamily": "Inter" } },
+            { "id": "el_desc", "type": "paragraph", "content": { "text": "Senior Marketing Manager — Building brands that move people across destination marketing, global partnerships, and high-impact sponsorship activations." }, "styles": { "fontSize": "14px", "fontWeight": "300", "color": "#8c8070", "maxWidth": "384px" } },
+            { "id": "el_photo", "type": "image", "content": { "src": "", "alt": "Diana Ramirez" }, "styles": { "borderRadius": "50%" } }
+          ]
+        },
+        {
+          "id": "sec_ticker",
+          "type": "ticker",
+          "label": "Ticker",
+          "visible": true,
+          "background": { "type": "color", "value": "#111008" },
+          "padding": { "top": 16, "bottom": 16, "left": 0, "right": 0 },
+          "maxWidth": 0,
+          "elements": [
+            { "id": "el_ticker_items", "type": "list-item", "content": { "items": "Destination Marketing,Visit Qatar,Formula 1,PSG Sponsorship,David Beckham Campaign,FIFA World Cup 2022,MotoGP,Geneva Motor Show,BBC · CNN · Condé Nast,Global Campaign Strategy" }, "styles": {} }
+          ]
+        },
+        {
+          "id": "sec_about",
+          "type": "text-image",
+          "label": "About",
+          "visible": true,
+          "background": { "type": "color", "value": "#f5f0e6" },
+          "padding": { "top": 112, "bottom": 112, "left": 32, "right": 32 },
+          "maxWidth": 1280,
+          "elements": [
+            { "id": "el_about_label", "type": "paragraph", "content": { "text": "01 — ABOUT" }, "styles": { "fontSize": "12px", "letterSpacing": "0.25em", "color": "#8c8070" } },
+            { "id": "el_about_h2", "type": "heading", "content": { "text": "The story.", "level": "2" }, "styles": { "fontFamily": "Cormorant Garamond", "fontSize": "clamp(2.5rem,5vw,4rem)", "fontWeight": "600", "color": "#1c1a16" } },
+            { "id": "el_about_quote", "type": "paragraph", "content": { "text": "Marketing that earns attention isn't loud — it's precise, culturally fluent, and built on genuine partnerships that create long-term brand equity." }, "styles": { "fontFamily": "Cormorant Garamond", "fontStyle": "italic", "fontSize": "18px", "color": "rgba(28,26,22,0.80)" } },
+            { "id": "el_about_photo", "type": "image", "content": { "src": "", "alt": "Diana Ramirez" }, "styles": { "borderRadius": "2px" } }
+          ]
+        },
+        {
+          "id": "sec_expertise",
+          "type": "grid",
+          "label": "Expertise",
+          "visible": true,
+          "background": { "type": "color", "value": "#f5f0e6" },
+          "padding": { "top": 16, "bottom": 112, "left": 32, "right": 32 },
+          "maxWidth": 1280,
+          "elements": [
+            { "id": "el_exp_label", "type": "paragraph", "content": { "text": "02 — EXPERTISE" }, "styles": { "fontSize": "12px", "letterSpacing": "0.25em", "color": "#8c8070" } },
+            { "id": "el_exp_h2", "type": "heading", "content": { "text": "What I bring.", "level": "2" }, "styles": { "fontFamily": "Cormorant Garamond", "fontSize": "clamp(2.5rem,5vw,4rem)", "fontWeight": "600", "color": "#1c1a16" } }
+          ]
+        },
+        {
+          "id": "sec_work",
+          "type": "cards",
+          "label": "Work",
+          "visible": true,
+          "background": { "type": "color", "value": "#f5f0e6" },
+          "padding": { "top": 112, "bottom": 112, "left": 32, "right": 32 },
+          "maxWidth": 1280,
+          "elements": [
+            { "id": "el_work_label", "type": "paragraph", "content": { "text": "03 — WORK" }, "styles": { "fontSize": "12px", "letterSpacing": "0.25em", "color": "#8c8070" } },
+            { "id": "el_work_h2", "type": "heading", "content": { "text": "The work.", "level": "2" }, "styles": { "fontFamily": "Cormorant Garamond", "fontSize": "clamp(2.5rem,5vw,4rem)", "fontWeight": "600", "color": "#1c1a16" } }
+          ]
+        },
+        {
+          "id": "sec_partnerships",
+          "type": "list",
+          "label": "Partnerships",
+          "visible": true,
+          "background": { "type": "color", "value": "#f5f0e6" },
+          "padding": { "top": 112, "bottom": 112, "left": 32, "right": 32 },
+          "maxWidth": 1280,
+          "elements": [
+            { "id": "el_par_label", "type": "paragraph", "content": { "text": "04 — PARTNERSHIPS" }, "styles": { "fontSize": "12px", "letterSpacing": "0.25em", "color": "#8c8070" } },
+            { "id": "el_par_h2", "type": "heading", "content": { "text": "Partners & brands.", "level": "2" }, "styles": { "fontFamily": "Cormorant Garamond", "fontSize": "clamp(2.5rem,5vw,4rem)", "fontWeight": "600", "color": "#1c1a16" } }
+          ]
+        },
+        {
+          "id": "sec_contact",
+          "type": "contact",
+          "label": "Contact",
+          "visible": true,
+          "background": { "type": "color", "value": "#111008" },
+          "padding": { "top": 128, "bottom": 128, "left": 32, "right": 32 },
+          "maxWidth": 1280,
+          "elements": [
+            { "id": "el_con_quote", "type": "paragraph", "content": { "text": "Open to senior marketing roles in destination, tourism, lifestyle or luxury — wherever strategy meets culture and partnerships create impact." }, "styles": { "fontFamily": "Cormorant Garamond", "fontStyle": "italic", "fontSize": "clamp(1.4rem,3vw,2.2rem)", "fontWeight": "300", "color": "rgba(245,240,230,0.80)" } },
+            { "id": "el_con_email", "type": "paragraph", "content": { "text": "dianamarie.ramirez@gmail.com", "href": "mailto:dianamarie.ramirez@gmail.com" }, "styles": { "color": "#f5f0e6" } },
+            { "id": "el_con_phone", "type": "paragraph", "content": { "text": "+974 6628 7219", "href": "tel:+97466287219" }, "styles": { "color": "#f5f0e6" } },
+            { "id": "el_con_location", "type": "paragraph", "content": { "text": "Doha, Qatar — ready to relocate" }, "styles": { "color": "#f5f0e6" } },
+            { "id": "el_con_avail", "type": "paragraph", "content": { "text": "Immediately available" }, "styles": { "color": "#f5f0e6" } },
+            { "id": "el_con_tags", "type": "paragraph", "content": { "text": "Tourism · Destination · Luxury · Lifestyle" }, "styles": { "color": "#b8935a" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

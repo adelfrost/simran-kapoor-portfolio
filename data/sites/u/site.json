@@ -1,0 +1,35 @@
+{
+  "id": "u",
+  "name": "User",
+  "slug": "u",
+  "createdAt": "2026-06-10T15:20:10.759Z",
+  "updatedAt": "2026-06-10T15:20:10.759Z",
+  "theme": {
+    "colors": {
+      "primary": "#b8935a",
+      "secondary": "#1c1a16",
+      "background": "#f5f0e6",
+      "surface": "rgba(28,26,22,0.04)",
+      "text": "#1c1a16",
+      "textMuted": "#8c8070",
+      "accent": "#b8935a",
+      "dark": "#111008"
+    },
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Inter"
+    },
+    "borderRadius": "2px"
+  },
+  "pages": [
+    {
+      "id": "page_5d444c10",
+      "name": "Home",
+      "slug": "/",
+      "seoTitle": "User",
+      "seoDescription": "",
+      "visible": true,
+      "sections": []
+    }
+  ]
+}
