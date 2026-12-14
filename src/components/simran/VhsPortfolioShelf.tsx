@@ -603,6 +603,11 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
             {Array.from({ length: virtualCount }).map((_, v) => {
               const film = safeItems[v % count];
               if (!film) return null;
+              const mediaTypeLabel = film.videoUrl
+                ? "VIDEO"
+                : film.duration.toLowerCase().includes("still") || film.duration.toLowerCase().includes("photo")
+                  ? "IMAGE"
+                  : "CAMPAIGN";
               return (
                 <div
                   key={`${film.id}-${v}`}
@@ -640,7 +645,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
                     >
                       {film.title}
                     </span>
-                    <span className="vhs-lbl text-[7px] border border-current px-1 py-0.5">VHS</span>
+                    <span className="vhs-lbl text-[7px] border border-current px-1 py-0.5">{mediaTypeLabel}</span>
                   </div>
 
                   {/* Cover Face */}
@@ -666,7 +671,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
                         <div className="flex items-center justify-between mt-1">
                           <span className="vhs-lbl text-[7px] text-[#ffd46e]">{film.tag}</span>
                           <span className="vhs-lbl text-[7px] border border-[#faf3e4]/60 text-[#faf3e4] px-1 py-0.5">
-                            VHS
+                            {mediaTypeLabel}
                           </span>
                         </div>
                       </div>
