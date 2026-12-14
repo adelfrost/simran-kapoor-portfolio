@@ -557,7 +557,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
               data-active={selectedBrand === "all" ? "true" : "false"}
               onClick={() => selectBrand("all")}
             >
-              ALL / すべて
+              ALL
             </button>
             {brands.map((b, i) => (
               <button
@@ -740,8 +740,6 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
           <div className="vhs-cursor-dot" />
           <div className="vhs-cursor-label">
             OPEN
-            <br />
-            開く
           </div>
         </div>
       </section>
@@ -761,7 +759,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
             className="vhs-box vhs-lbl vhs-detail-close"
             onClick={closeDetail}
           >
-            CLOSE / 閉じる
+            CLOSE
           </button>
 
           <div className="vhs-detail-left">
@@ -781,7 +779,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
                 className="vhs-lbl vhs-detail-watch"
                 onClick={() => setShowVideo((v) => !v)}
               >
-                {showVideo ? "HIDE FILM / 映像を閉じる" : "WATCH CAMPAIGN / 映画を見る"}
+                {showVideo ? "HIDE FILM" : "WATCH CAMPAIGN"}
               </button>
             )}
           </div>
