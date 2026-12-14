@@ -3,10 +3,11 @@
 import { FormEvent, useState } from "react";
 
 interface Props {
-  initial: { name: string; email: string; role: "admin" | "editor" };
+  initial: { username: string; name: string; email: string; role: "admin" | "editor" };
 }
 
 export default function AccountClient({ initial }: Props) {
+  const [username, setUsername] = useState(initial.username);
   const [name, setName] = useState(initial.name);
   const [email, setEmail] = useState(initial.email);
   const [currentPassword, setCurrentPassword] = useState("");
@@ -23,6 +24,7 @@ export default function AccountClient({ initial }: Props) {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          username,
           name,
           email,
           currentPassword: currentPassword || undefined,
@@ -67,6 +69,10 @@ export default function AccountClient({ initial }: Props) {
           <div className="rounded-xl border border-[#231f19] bg-[#13110d] p-5">
             <h2 className="mb-4 text-sm font-semibold text-[#c9a25e]">Profile</h2>
             <div className="flex flex-col gap-4">
+              <div>
+                <label className={labelCls}>Username</label>
+                <input className={inputCls} value={username} onChange={(e) => setUsername(e.target.value)} />
+              </div>
               <div>
                 <label className={labelCls}>Name</label>
                 <input className={inputCls} value={name} onChange={(e) => setName(e.target.value)} />

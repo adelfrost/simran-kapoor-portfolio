@@ -1,16 +1,18 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { signToken, verifyPassword, COOKIE_NAME } from '@/lib/zaviAuth';
-import { findUserByEmail } from '@/lib/zaviUsers';
+import { findUserByIdentifier } from '@/lib/zaviUsers';
 
 export async function POST(req: NextRequest) {
   try {
-    const { email, password } = await req.json() as { email: string; password: string };
+    const body = await req.json() as { email?: string; username?: string; password?: string };
+    const identifier = (body.username || body.email || '').trim();
+    const password = body.password || '';
 
-    if (!email || !password) {
-      return NextResponse.json({ error: 'Email and password required' }, { status: 400 });
+    if (!identifier || !password) {
+      return NextResponse.json({ error: 'Username/email and password required' }, { status: 400 });
     }
 
-    const user = findUserByEmail(email);
+    const user = findUserByIdentifier(identifier);
     if (!user) {
       return NextResponse.json({ error: 'Invalid credentials' }, { status: 401 });
     }

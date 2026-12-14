@@ -122,6 +122,94 @@ export interface CustomPage {
   html: string; // rendered body for custom pages
 }
 
+/* ============================ KOLIBRIE + BRANDS + VHS SHELF ============================ */
+export interface KolibrieHeroCard {
+  id: string;
+  image: string;
+  label: string;
+}
+
+export interface KolibrieDropCard {
+  id: string;
+  title: string;
+  color: "tomato" | "sky" | "butter" | "sage" | "pink";
+  image: string;
+  brandId: string;
+  href: string;
+}
+
+export interface KolibrieFlockCard {
+  id: string;
+  side: "left" | "right";
+  offset: string;
+  top: string;
+  width: string;
+  rotate: number;
+  speed: number;
+  image: string;
+  label: string;
+  labelRotate: number;
+  isCaption: boolean;
+}
+
+export interface KolibrieConfig {
+  wordmark: string;
+  heroTop: string;
+  heroBottomPrefix: string;
+  heroBottomAccent: string;
+  heroLinkLabel: string;
+  heroVideoUrl: string;
+  heroPosterUrl: string;
+  heroCards: KolibrieHeroCard[];
+  drops: {
+    eyebrow: string;
+    headline: string;
+    headlineAccent: string;
+    badgeText: string;
+    cards: KolibrieDropCard[];
+  };
+  flock: {
+    stampText: string;
+    eyebrow: string;
+    headlinePrefix: string;
+    headlineBold: string;
+    headlineSuffix: string;
+    paragraph: string;
+    cards: KolibrieFlockCard[];
+  };
+}
+
+export interface HospitalityBrand {
+  id: string;
+  name: string;
+  shortName: string;
+  location: string;
+  role: string;
+  period: string;
+  highlight: string;
+  badgeText: string;
+  accentColor: string;
+  isFuture?: boolean;
+}
+
+export interface VhsFilmItem {
+  id: string;
+  brandId: string;
+  era: string;
+  title: string;
+  subtitle: string;
+  tag: string;
+  year: string;
+  genre: string;
+  duration: string;
+  synopsis: string;
+  credit: string;
+  coverImage: string;
+  spineColor: string;
+  spineTextColor: string;
+  videoUrl: string;
+}
+
 /* ============================ ROOT ============================ */
 export interface SiteData {
   site: {
@@ -211,6 +299,9 @@ export interface SiteData {
   };
   media: MediaItem[];
   pages: CustomPage[];
+  kolibrie?: KolibrieConfig;
+  brands?: HospitalityBrand[];
+  shelf?: VhsFilmItem[];
 }
 
 export function readContent(): SiteData {

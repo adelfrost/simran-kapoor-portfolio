@@ -51,14 +51,14 @@ export default function ZaviLoginPage() {
           <form onSubmit={handleSubmit} className="flex flex-col gap-5">
             <div>
               <label className="font-sans text-[11px] uppercase tracking-[0.15em] text-[rgba(245,240,230,0.50)] block mb-2">
-                Email
+                Username or Email
               </label>
               <input
-                type="email"
+                type="text"
                 value={email}
                 onChange={e => setEmail(e.target.value)}
                 required
-                placeholder="admin@zavi.build"
+                placeholder="simranK"
                 className="w-full bg-[rgba(245,240,230,0.06)] border border-[rgba(245,240,230,0.10)] rounded-sm px-4 py-3 text-[#f5f0e6] font-sans text-sm placeholder-[rgba(245,240,230,0.30)] focus:outline-none focus:border-[#b8935a] transition-colors"
               />
             </div>

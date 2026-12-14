@@ -1,5 +1,6 @@
 export interface ZaviUser {
   id: string;
+  username?: string;
   email: string;
   passwordHash: string;
   role: 'admin' | 'editor';

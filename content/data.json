@@ -1,479 +1,179 @@
 {
   "site": {
-    "title": "Diana Ramirez — Senior Marketing Manager",
-    "tagline": "Destination Marketing & Partnerships",
-    "seoTitle": "Diana Ramirez | Destination Marketing & Partnerships",
-    "seoDescription": "Senior Marketing Manager specialising in destination marketing, global partnerships and high-impact sponsorship activations — from Visit Qatar's global campaigns to Formula 1, PSG and David Beckham.",
-    "ogImage": "/assets/img/vq-london-wtm-campaign-launch.jpg",
+    "title": "Simran Kapoor — Luxury Hospitality Marketing & PR",
+    "tagline": "Luxury Hospitality Marketing & Communications",
+    "seoTitle": "Simran Kapoor | Luxury Hospitality Marketing & PR",
+    "seoDescription": "Luxury hospitality marketing and communications professional in Doha, Qatar. Hotelier Middle East Marketing Power List 2024 — Mondrian Doha, Waldorf Astoria West Bay, The Chedi Katara & Marsa Malaz Kempinski.",
+    "ogImage": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w1600",
     "theme": {
-      "ink": "#0b0a08",
-      "ink2": "#14110d",
-      "bone": "#ece7dd",
+      "ink": "#141110",
+      "ink2": "#1d1917",
+      "bone": "#faf3e4",
       "boneDim": "#9a9182",
-      "paper": "#f4efe6",
-      "gold": "#c9a25e"
+      "paper": "#faf3e4",
+      "gold": "#ef4a23"
     },
     "social": {
-      "email": "dianamarie.ramirez@gmail.com",
-      "whatsapp": "+974 6628 7219",
+      "email": "simrankapoor95@hotmail.com",
+      "whatsapp": "+974 3120 7857",
       "linkedin": "",
       "instagram": ""
     }
   },
   "nav": {
-    "wordmark": "DIANA RAMIREZ",
+    "wordmark": "Simran",
     "links": [
-      {
-        "index": "01",
-        "label": "About",
-        "href": "#about"
-      },
-      {
-        "index": "02",
-        "label": "Work",
-        "href": "#work"
-      },
-      {
-        "index": "03",
-        "label": "Films",
-        "href": "#films"
-      },
-      {
-        "index": "04",
-        "label": "Partnerships",
-        "href": "#partnerships"
-      },
-      {
-        "index": "05",
-        "label": "Contact",
-        "href": "#contact"
-      }
+      { "index": "01", "label": "About", "href": "#about" },
+      { "index": "02", "label": "Work", "href": "#work" },
+      { "index": "03", "label": "Portfolio", "href": "#portfolio" }
     ],
-    "cta": {
-      "label": "Let's connect",
-      "href": "mailto:dianamarie.ramirez@gmail.com"
-    },
-    "clock": {
-      "label": "DOH",
-      "timezone": "Asia/Qatar"
-    }
+    "cta": { "label": "Contact", "href": "#about" },
+    "clock": { "label": "DOH", "timezone": "Asia/Qatar" }
   },
   "hero": {
-    "eyebrow": "Diana Ramirez — Senior Marketing Manager",
+    "eyebrow": "Simran Kapoor — Luxury Hospitality Marketing & PR",
     "lines": [
-      {
-        "text": "Destination",
-        "accent": false,
-        "italic": false
-      },
-      {
-        "text": "Marketing",
-        "accent": false,
-        "italic": false
-      },
-      {
-        "text": "& Partnerships",
-        "accent": true,
-        "italic": true
-      }
+      { "text": "Stories that", "accent": false, "italic": false },
+      { "text": "get", "accent": false, "italic": false },
+      { "text": "shared", "accent": true, "italic": true }
     ],
-    "description": "Building brands that move people — from shaping Qatar's global tourism narrative to orchestrating high-impact partnerships and sponsorship activations on the world stage.",
+    "description": "Hotelier Middle East Marketing Power List 2024. Translating luxury hospitality brand direction into culturally fluent campaigns across Doha, Mauritius, India and the UK.",
     "tags": [
-      "Visit Qatar",
-      "Formula 1",
-      "PSG",
-      "MotoGP",
-      "FIFA",
-      "David Beckham"
+      "Mondrian Doha",
+      "Waldorf Astoria",
+      "The Chedi Katara",
+      "Kempinski",
+      "IHG Future",
+      "Morimoto Doha"
     ],
     "stats": [
-      {
-        "value": "8+",
-        "label": "Years in marketing"
-      },
-      {
-        "value": "15+",
-        "label": "Major partnerships"
-      }
+      { "value": "+30%", "label": "Direct bookings growth" },
+      { "value": "500+", "label": "Global media placements" }
     ],
-    "availability": {
-      "text": "Available for senior roles",
-      "active": true
-    },
+    "availability": { "text": "Doha, Qatar · Marketing Power List 2024", "active": true },
     "videos": [
       {
         "id": "v1",
-        "label": "Global Campaign",
-        "src": "/assets/video/hero-global-campaign.mp4",
-        "poster": "/assets/poster/hero-global-campaign.jpg"
-      },
-      {
-        "id": "v2",
-        "label": "Live Activations",
-        "src": "/assets/video/hero-on-set.mp4",
-        "poster": "/assets/poster/hero-on-set.jpg"
-      },
-      {
-        "id": "v3",
-        "label": "On Production",
-        "src": "/assets/video/hero-shop-qatar.mp4",
-        "poster": "/assets/poster/hero-shop-qatar.jpg"
+        "label": "Mondrian Turns 8",
+        "src": "",
+        "poster": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w2048"
       }
     ],
-    "scrollLabel": "Scroll"
+    "scrollLabel": "See the reel"
   },
   "ticker": {
     "items": [
-      "Destination Marketing",
-      "Visit Qatar",
-      "Formula 1",
-      "PSG Sponsorship",
-      "David Beckham Campaign",
-      "FIFA World Cup 2022",
-      "MotoGP",
-      "Geneva Motor Show",
-      "BBC · CNN · Condé Nast",
-      "Global Campaign Strategy"
+      "Mondrian Doha",
+      "Waldorf Astoria West Bay",
+      "The Chedi Katara",
+      "Marsa Malaz Kempinski",
+      "IHG InterContinental (Future)",
+      "Vogue · Harper's Bazaar",
+      "Condé Nast Traveler",
+      "Michelin Guide Morimoto"
     ]
   },
   "about": {
     "no": "01",
     "label": "About",
-    "heading": "The story.",
-    "lead": "Eight years turning culture into brand equity — across hospitality, destination marketing and global sponsorship.",
-    "quote": "Marketing that earns attention isn't loud — it's precise, culturally fluent, and built on genuine partnerships that create long-term brand equity.",
-    "portrait": "/assets/img/headshot.jpg",
+    "heading": "Meet the journey.",
+    "lead": "Hotelier Middle East Marketing Power List 2024 — shaping Doha's most iconic luxury hospitality destinations.",
+    "quote": "Translating global brand direction into locally relevant, editorial-grade campaigns across pre-opening and established luxury properties.",
+    "portrait": "https://lh3.googleusercontent.com/d/1TOqCM60OTy7y8vk0ocFVXvXJqFiPUARk=w1200",
     "timeline": [
       {
         "id": "t1",
-        "period": "2020 — Present",
-        "role": "Marketing Manager",
-        "company": "Visit Qatar / Qatar Tourism",
-        "description": "Pioneered Qatar's first global tourism campaign and the landmark Piccadilly Circus takeover at World Travel Market 2021, ahead of the FIFA World Cup 2022.",
-        "highlight": "F1 · MotoGP · PSG · Geneva Motor Show · David Beckham · BBC · CNN · Discovery · Sky · Condé Nast · Wanderlust"
+        "period": "Sep 2024 — Present",
+        "role": "PR & Marketing Manager",
+        "company": "Mondrian Doha",
+        "description": "Lead integrated marketing communications, PR and brand strategy for a 270-key luxury lifestyle hotel with seven F&B concepts, including Michelin Guide-selected Morimoto Doha.",
+        "highlight": "+30% direct bookings via seasonal & 8-year anniversary campaigns"
       },
       {
         "id": "t2",
-        "period": "2016 — 2020",
-        "role": "Marketing Executive",
-        "company": "InterContinental Doha Beach & Spa ",
-        "description": "Full-stack marketing across PR, content, events and restaurant launches, with coverage in Gulf Times, Time Out Doha and Harper's Bazaar Qatar.",
-        "highlight": "Best Restaurant · Best Bar · Best Newcomer awards"
+        "period": "Jan — Sep 2024",
+        "role": "Marketing & Communications Manager",
+        "company": "Waldorf Astoria West Bay",
+        "description": "Led soft-opening marketing communications, signature dining campaigns, and luxury-brand partnerships including TAG Heuer.",
+        "highlight": "Coverage in Vogue, Travel + Leisure, Robb Report, Harper's Bazaar & Condé Nast Traveler"
+      },
+      {
+        "id": "t3",
+        "period": "Jul 2022 — Jan 2024",
+        "role": "Assistant Marketing & PR Manager",
+        "company": "The Chedi Katara Hotel & Resort",
+        "description": "Core pre-opening team for the November 2022 launch, supporting FIFA World Cup operations, VIP activations and guest experience delivery.",
+        "highlight": "500+ media placements & 10,000+ social followers in year one"
+      },
+      {
+        "id": "t4",
+        "period": "Nov 2020 — Feb 2022",
+        "role": "Marketing & PR Executive",
+        "company": "Marsa Malaz Kempinski, The Pearl",
+        "description": "Executed marketing campaigns across 12 F&B venues and Clarins Spa; directed photography and videography production.",
+        "highlight": "COVID-19 safety campaign adopted as global Kempinski brand standard"
+      },
+      {
+        "id": "t5",
+        "period": "Nov 2017 — Sep 2019",
+        "role": "Junior Editorial & Events Assistant",
+        "company": "Grazia & Harper's Bazaar Qatar (ITP Media)",
+        "description": "Supported the Editor-in-Chief with luxury lifestyle features, high-profile interviews, staycations and VIP branded events.",
+        "highlight": "End-to-end editorial production across print & digital"
       }
     ]
   },
   "expertise": {
     "no": "02",
     "label": "Expertise",
-    "heading": "What I bring.",
-    "intro": "A full-stack marketing skillset built from high-stakes, high-visibility campaigns and world-class sponsorship activations.",
+    "heading": "Core disciplines.",
+    "intro": "Integrated luxury hospitality marketing from creative direction to commercial impact.",
     "items": [
-      {
-        "id": "e1",
-        "no": "01",
-        "title": "Destination Marketing",
-        "description": "Integrated campaigns that position places, build aspiration and shift global perception of a destination."
-      },
-      {
-        "id": "e2",
-        "no": "02",
-        "title": "Partnerships & Sponsorships",
-        "description": "End-to-end strategy across sport, luxury and lifestyle — from negotiation through activation and optimisation."
-      },
-      {
-        "id": "e3",
-        "no": "03",
-        "title": "Campaign Strategy",
-        "description": "Multi-channel campaign development grounded in audience insight and cultural relevance."
-      },
-      {
-        "id": "e4",
-        "no": "04",
-        "title": "Creative Direction",
-        "description": "Visual and narrative direction for film, photography and digital — including on-set production."
-      },
-      {
-        "id": "e5",
-        "no": "05",
-        "title": "PR & Communications",
-        "description": "Media strategy, press relations, reputation management and travel-trade media."
-      },
-      {
-        "id": "e6",
-        "no": "06",
-        "title": "Content & Media Partnerships",
-        "description": "Broadcast and editorial partnerships with global titles — BBC, CNN, Discovery, Sky and Condé Nast."
-      }
+      { "id": "e1", "no": "01", "title": "Brand Identity & Standards", "description": "Maintaining brand governance across digital, print, Ennismore/Hilton/Kempinski global guidelines and guest-facing touchpoints." },
+      { "id": "e2", "no": "02", "title": "Creative Direction & Film", "description": "Directing campaign photography, short-form reels, VHS-inspired teasers and editorial visual storytelling." },
+      { "id": "e3", "no": "03", "title": "Media, PR & Luxury Partnerships", "description": "Securing tier-1 press in Vogue, Condé Nast Traveler, Robb Report and orchestrating collaborations like TAG Heuer." },
+      { "id": "e4", "no": "04", "title": "F&B & Seasonal Campaigns", "description": "Launching multi-outlet dining concepts including Michelin Guide-selected Morimoto Doha, driving +30% direct bookings." }
     ]
   },
   "work": {
     "no": "03",
-    "label": "Selected Work",
-    "heading": "The work.",
-    "intro": "Flagship campaigns and activations in destination marketing and global sponsorship for Visit Qatar.",
-    "projects": [
-      {
-        "id": "w1",
-        "no": "01",
-        "title": "Experience a World Beyond",
-        "period": "2021",
-        "role": "Global campaign launch",
-        "description": "Qatar's pivotal global campaign went live across 17+ countries — from digital to iconic OOH at London's Piccadilly Circus and New York's Times Square — in the lead-up to the FIFA World Cup 2022.",
-        "tags": [
-          "Global Campaign",
-          "OOH / Piccadilly",
-          "WTM London"
-        ],
-        "image": "/assets/img/vq-london-wtm-campaign-launch.jpg",
-        "gallery": [
-          "/assets/img/vq-campaign-launch-2021.jpg",
-          "/assets/img/vq-london-wtm-campaign-launch.jpg"
-        ],
-        "videoUrl": "https://www.youtube.com/watch?v=Tyt3rT9HbBs",
-        "reel": "",
-        "featured": true
-      },
-      {
-        "id": "w2",
-        "no": "02",
-        "title": "Formula 1 Qatar Grand Prix",
-        "period": "2021 & 2023",
-        "role": "Marketing & partnership activation lead",
-        "description": "Led marketing and partnership activation for Qatar's debut F1 Grand Prix and its 2023 return — LED and trackside branding, digital campaigns, press engagement and VIP hospitality.",
-        "tags": [
-          "Sports Marketing",
-          "Event Marketing",
-          "Visit Qatar"
-        ],
-        "image": "/assets/img/vq-first-f1-in-qatar.jpg",
-        "gallery": [
-          "/assets/img/vq-f1-campaign-launch-2021.jpg",
-          "/assets/img/vq-first-f1-in-qatar.jpg"
-        ],
-        "videoUrl": "https://www.youtube.com/watch?v=vnkKd1AbPqg",
-        "reel": "/assets/video/reel-f1.mp4",
-        "featured": false
-      },
-      {
-        "id": "w3",
-        "no": "03",
-        "title": "Paris Saint-Germain Partnership",
-        "period": "2021 — Present",
-        "role": "Activation lead, then strategic support",
-        "description": "LED stadium activations, player image campaigns, email marketing and workshop programming — plus inventive content series shot between Paris and Doha.",
-        "tags": [
-          "PSG Stadium Activation",
-          "Sports Sponsorship"
-        ],
-        "image": "/assets/img/vq-psg-shoot.jpg",
-        "gallery": [
-          "/assets/img/vq-psg-shoot.jpg"
-        ],
-        "videoUrl": "https://www.youtube.com/watch?v=V2nAMuZ-yT0",
-        "reel": "/assets/video/reel-psg.mp4",
-        "featured": false
-      },
-      {
-        "id": "w4",
-        "no": "04",
-        "title": "David Beckham — Qatar Stopover",
-        "period": "2021 — 2022",
-        "role": "Ambassador film production",
-        "description": "The first-ever Beckham stopover campaign for Visit Qatar — on-set filming, concept alignment and market rollout leveraging Qatar's partnership with the football legend.",
-        "tags": [
-          "Ambassador Film",
-          "Stopover Campaign"
-        ],
-        "image": "/assets/img/vq-david-b.-campaign.jpg",
-        "gallery": [
-          "/assets/img/vq-david-b.-campaign.jpg"
-        ],
-        "videoUrl": "https://www.youtube.com/watch?v=f2P_w_htUpw",
-        "reel": "",
-        "featured": false
-      },
-      {
-        "id": "w5",
-        "no": "05",
-        "title": "L'Arc de Triomphe Activation",
-        "period": "2021",
-        "role": "OOH & influencer activation",
-        "description": "A striking Visit Qatar takeover in the heart of Paris — LED advertising and influencer programming around one of France's most iconic landmarks.",
-        "tags": [
-          "OOH France",
-          "Influencer",
-          "Activation"
-        ],
-        "image": "/assets/img/vq-l-arc-de-triomphe-activation-france.jpg",
-        "gallery": [
-          "/assets/img/vq-larc-de-triomphe.jpg",
-          "/assets/img/vq-larc-de-triomphe-influencers.jpg",
-          "/assets/img/vq-led-ads-in-france.jpg"
-        ],
-        "videoUrl": "",
-        "reel": "",
-        "featured": false
-      },
-      {
-        "id": "w6",
-        "no": "06",
-        "title": "Restaurant Brand Launches",
-        "period": "2016 — 2020",
-        "role": "Integrated marketing & PR",
-        "description": "Brand launches for La Mar and Manko Doha at InterContinental — integrated PR, influencer, social and event campaigns that earned Best Restaurant, Best Bar and Best Newcomer.",
-        "tags": [
-          "F&B Marketing",
-          "Award Campaigns",
-          "PR"
-        ],
-        "image": "/assets/img/icd-manko-launch.jpg",
-        "gallery": [
-          "/assets/img/icd-manko-launch.jpg",
-          "/assets/img/icd-manko-launch-p2.jpg",
-          "/assets/img/icd-awards.jpg"
-        ],
-        "videoUrl": "",
-        "reel": "/assets/video/reel-press.mp4",
-        "featured": false
-      }
-    ]
+    "label": "Work",
+    "heading": "Latest drops.",
+    "intro": "Made to be watched twice. Five flagship campaigns from the edit desk.",
+    "projects": []
   },
   "films": {
     "no": "04",
-    "label": "Campaign Films",
-    "heading": "On film.",
-    "intro": "A selection of broadcast and digital campaign films produced and activated across markets.",
-    "items": [
-      {
-        "id": "f1",
-        "title": "Experience a World Beyond",
-        "client": "Visit Qatar",
-        "year": "2021",
-        "youtube": "https://www.youtube.com/watch?v=Tyt3rT9HbBs",
-        "poster": "/assets/poster/hero-global-campaign.jpg"
-      },
-      {
-        "id": "f2",
-        "title": "David Beckham — Stopover",
-        "client": "Visit Qatar",
-        "year": "2022",
-        "youtube": "https://www.youtube.com/watch?v=f2P_w_htUpw",
-        "poster": "/assets/img/vq-david-b.-campaign.jpg"
-      },
-      {
-        "id": "f3",
-        "title": "F1 Qatar Grand Prix",
-        "client": "Visit Qatar",
-        "year": "2024",
-        "youtube": "https://www.youtube.com/watch?v=vnkKd1AbPqg",
-        "poster": "/assets/poster/reel-f1.jpg"
-      },
-      {
-        "id": "f4",
-        "title": "Geneva International Motor Show",
-        "client": "Visit Qatar",
-        "year": "2023",
-        "youtube": "https://www.youtube.com/watch?v=qp1NGeIeNZs",
-        "poster": "/assets/img/vq-led-ads-in-france.jpg"
-      },
-      {
-        "id": "f5",
-        "title": "PSG × Qatar",
-        "client": "Visit Qatar",
-        "year": "2023",
-        "youtube": "https://www.youtube.com/watch?v=V2nAMuZ-yT0",
-        "poster": "/assets/poster/reel-psg.jpg"
-      },
-      {
-        "id": "f6",
-        "title": "Winter in Qatar",
-        "client": "Visit Qatar",
-        "year": "2023",
-        "youtube": "https://www.youtube.com/watch?v=rbULVU6fz8U",
-        "poster": "/assets/img/vq-chefs-of-qatar.jpg"
-      },
-      {
-        "id": "f7",
-        "title": "CNN — Education in Qatar",
-        "client": "Visit Qatar × CNN",
-        "year": "2021",
-        "youtube": "https://www.youtube.com/watch?v=XYrgE3Dj2X8",
-        "poster": "/assets/img/vq-work-photoshoot.jpg"
-      },
-      {
-        "id": "f8",
-        "title": "Qatar International Food Festival",
-        "client": "Visit Qatar",
-        "year": "2023",
-        "youtube": "https://www.youtube.com/watch?v=exV1GCDvxQ4",
-        "poster": "/assets/img/vq-chefs-of-qatar.jpg"
-      }
-    ]
+    "label": "Films",
+    "heading": "Campaign Shelf.",
+    "intro": "Every reel, launch film and seasonal drop across Doha's premier luxury properties.",
+    "items": []
   },
   "partnerships": {
     "no": "05",
     "label": "Partnerships",
-    "heading": "Partners & brands.",
-    "intro": "A selection of the organisations and brands partnered with across sport, media and lifestyle.",
+    "heading": "Press & Collaborations.",
+    "intro": "Selected media features and luxury brand activations.",
     "groups": [
       {
-        "id": "g1",
-        "category": "Sports & Events",
+        "id": "pg1",
+        "category": "International & Regional Press",
         "partners": [
-          {
-            "name": "Formula 1",
-            "note": "Qatar Grand Prix debut (2021) & return (2023) — full activation lead"
-          },
-          {
-            "name": "FIFA",
-            "note": "FIFA World Cup Qatar 2022 — destination marketing alignment"
-          },
-          {
-            "name": "Paris Saint-Germain / UEFA",
-            "note": "PSG × Visit Qatar stadium & digital sponsorship activation"
-          },
-          {
-            "name": "MotoGP",
-            "note": "Qatar MotoGP — on-ground activation & content production"
-          },
-          {
-            "name": "Geneva Intl Motor Show",
-            "note": "GIMS Qatar — partnership lead & ongoing optimisation"
-          },
-          {
-            "name": "David Beckham",
-            "note": "Individual ambassador — Qatar Stopover campaign production"
-          }
+          { "name": "Vogue", "note": "Editorial feature" },
+          { "name": "Condé Nast Traveler", "note": "Luxury travel coverage" },
+          { "name": "Harper's Bazaar", "note": "Lifestyle & dining" },
+          { "name": "Robb Report", "note": "Luxury hospitality" },
+          { "name": "Travel + Leisure", "note": "Destination spotlight" }
         ]
       },
       {
-        "id": "g2",
-        "category": "Media & Content",
+        "id": "pg2",
+        "category": "Luxury & Culinary Partners",
         "partners": [
-          {
-            "name": "BBC",
-            "note": "Broadcast content partnership for Qatar destination storytelling"
-          },
-          {
-            "name": "CNN",
-            "note": "International broadcast content and campaign integration"
-          },
-          {
-            "name": "Discovery",
-            "note": "Destination documentary and branded-content partnership"
-          },
-          {
-            "name": "Sky",
-            "note": "Sports and travel content partnership across the UK market"
-          },
-          {
-            "name": "Condé Nast",
-            "note": "Luxury travel editorial partnership across titles"
-          },
-          {
-            "name": "Wanderlust",
-            "note": "Travel-media editorial and destination feature campaigns"
-          }
+          { "name": "TAG Heuer", "note": "Waldorf Astoria partnership" },
+          { "name": "Morimoto Doha", "note": "Michelin Guide-selected" },
+          { "name": "Clarins Spa", "note": "Kempinski wellness campaigns" },
+          { "name": "Ennismore", "note": "Mondrian Doha brand alignment" }
         ]
       }
     ]
@@ -481,255 +181,356 @@
   "contact": {
     "no": "06",
     "label": "Contact",
-    "introLines": [
-      "Open to senior marketing roles in destination,",
-      "tourism, luxury and lifestyle."
-    ],
-    "typewriter": "Wherever strategy meets culture and partnerships create impact — let's talk.",
+    "introLines": ["Doha, Qatar", "Luxury Hospitality Marketing & PR"],
+    "typewriter": "Let's build the next iconic hospitality story.",
     "pills": [
-      {
-        "id": "p1",
-        "label": "Email",
-        "value": "dianamarie.ramirez@gmail.com",
-        "href": "mailto:dianamarie.ramirez@gmail.com",
-        "type": "mail"
-      },
-      {
-        "id": "p2",
-        "label": "WhatsApp",
-        "value": "+974 6628 7219",
-        "href": "https://wa.me/97466287219",
-        "type": "link"
-      },
-      {
-        "id": "p3",
-        "label": "Copy email",
-        "value": "dianamarie.ramirez@gmail.com",
-        "href": "",
-        "type": "copy"
-      }
+      { "id": "c1", "label": "Email", "value": "simrankapoor95@hotmail.com", "href": "mailto:simrankapoor95@hotmail.com", "type": "mail" },
+      { "id": "c2", "label": "Phone / WhatsApp", "value": "+974 3120 7857", "href": "tel:+97431207857", "type": "tel" }
     ],
-    "location": "Doha, Qatar — ready to relocate",
-    "availability": "Immediately available",
-    "focus": [
-      "Tourism",
-      "Destination",
-      "Luxury",
-      "Lifestyle"
-    ],
-    "bgVideo": "/assets/video/hero-shop-qatar.mp4",
-    "bgPoster": "/assets/poster/hero-shop-qatar.jpg"
+    "location": "Doha, Qatar",
+    "availability": "PR & Marketing Manager · Mondrian Doha",
+    "focus": ["Brand Strategy", "F&B Campaigns", "PR & Media", "Creative Direction"],
+    "bgVideo": "",
+    "bgPoster": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w1600"
   },
   "footer": {
-    "copy": "© 2026 — Diana Ramirez",
-    "tagline": "Destination Marketing · Partnerships · Strategy",
-    "note": "Doha, Qatar"
+    "copy": "© 2026 SIMRAN KAPOOR. ALL RIGHTS RESERVED.",
+    "tagline": "Luxury Hospitality Marketing & Communications · Doha, Qatar",
+    "note": "Hotelier Middle East Marketing Power List 2024"
   },
   "media": [
+    { "id": "m1", "type": "image", "url": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w1600", "name": "Mondrian Turns 8 Feed 1" },
+    { "id": "m2", "type": "image", "url": "https://lh3.googleusercontent.com/d/1zGHpHXnRVC9BOf8wRFFtt4PHoosEu2hO=w1600", "name": "Mondrian Turns 8 Feed 2" },
+    { "id": "m3", "type": "image", "url": "https://lh3.googleusercontent.com/d/1XuTh6sCmdds7lakwKbVby5uxuSLzB-au=w1600", "name": "Mondrian Beach Still 005" },
+    { "id": "m4", "type": "image", "url": "https://lh3.googleusercontent.com/d/14Ltckl8dfJ14eLXn109lyX6mHkmTl5pm=w1600", "name": "Mondrian Beach Still 009" },
+    { "id": "m5", "type": "image", "url": "https://lh3.googleusercontent.com/d/1TOqCM60OTy7y8vk0ocFVXvXJqFiPUARk=w1600", "name": "Mondrian Festive 2026 Hero" },
+    { "id": "m6", "type": "image", "url": "https://lh3.googleusercontent.com/d/1dmmgtegNpg_wB0fcobN1bAU-bois6_Gi=w1600", "name": "Mondrian Summer 2026 Work 1" },
+    { "id": "m7", "type": "video", "url": "https://drive.google.com/file/d/1S4LZdWUUd8xgqTfva6ZGquHJweGCqB1m/preview", "name": "Mondrian 8 Year Anniversary Film" },
+    { "id": "m8", "type": "video", "url": "https://drive.google.com/file/d/1oD8v9ux-0YU67OZGB8DsMOshjpv9LnrQ/preview", "name": "Mondrian Beach 30s Film" },
+    { "id": "m9", "type": "video", "url": "https://drive.google.com/file/d/15M36VLGL96vKdpUVNrbU5OLije0eJFxL/preview", "name": "Mondrian Festive 2026 60s Film" },
+    { "id": "m10", "type": "video", "url": "https://drive.google.com/file/d/1T4CP03-6jgy1ksnp1tnSoXDkb8KUI1Os/preview", "name": "Mondrian Summer 2026 Work Film" }
+  ],
+  "pages": [],
+  "kolibrie": {
+    "wordmark": "Simran",
+    "heroTop": "Stories that",
+    "heroBottomPrefix": "get",
+    "heroBottomAccent": "shared",
+    "heroLinkLabel": "See the reel",
+    "heroVideoUrl": "",
+    "heroPosterUrl": "https://lh3.googleusercontent.com/d/1YeARRh5-KVmnA4BXjoqpb6KhmZ9e94HV=w2048",
+    "heroCards": [
+      { "id": "hc1", "image": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w1200", "label": "Mondrian Turns 8" },
+      { "id": "hc2", "image": "https://lh3.googleusercontent.com/d/1XuTh6sCmdds7lakwKbVby5uxuSLzB-au=w1200", "label": "Beach Campaign" },
+      { "id": "hc3", "image": "https://lh3.googleusercontent.com/d/1TOqCM60OTy7y8vk0ocFVXvXJqFiPUARk=w1200", "label": "Festive 2026" },
+      { "id": "hc4", "image": "https://lh3.googleusercontent.com/d/1dmmgtegNpg_wB0fcobN1bAU-bois6_Gi=w1200", "label": "Summer 2026" },
+      { "id": "hc5", "image": "https://lh3.googleusercontent.com/d/1zGHpHXnRVC9BOf8wRFFtt4PHoosEu2hO=w1200", "label": "8 Year Teasers" },
+      { "id": "hc6", "image": "https://lh3.googleusercontent.com/d/14Ltckl8dfJ14eLXn109lyX6mHkmTl5pm=w1200", "label": "Mondrian Beach" },
+      { "id": "hc7", "image": "https://lh3.googleusercontent.com/d/1LYdKU_61egexO9yqdr4qOFx8x4vWSMYf=w1200", "label": "Festive 2025" },
+      { "id": "hc8", "image": "https://lh3.googleusercontent.com/d/1OxwbJumTndsjk0ID3MDReJ_4pY-icFGT=w1200", "label": "Summer Queue" }
+    ],
+    "drops": {
+      "eyebrow": "Made to be watched twice. Five signature campaigns from Doha's luxury hospitality scene.",
+      "headline": "Latest",
+      "headlineAccent": "drops",
+      "badgeText": "SCROLL · SAVE · SHARE · REPEAT ·",
+      "cards": [
+        { "id": "d1", "title": "MONDRIAN TURNS 8", "color": "tomato", "image": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w1600", "brandId": "mondrian", "href": "#portfolio" },
+        { "id": "d2", "title": "BEACH ESCAPE", "color": "sky", "image": "https://lh3.googleusercontent.com/d/1XuTh6sCmdds7lakwKbVby5uxuSLzB-au=w1600", "brandId": "mondrian", "href": "#portfolio" },
+        { "id": "d3", "title": "FESTIVE 2026", "color": "butter", "image": "https://lh3.googleusercontent.com/d/1TOqCM60OTy7y8vk0ocFVXvXJqFiPUARk=w1600", "brandId": "mondrian", "href": "#portfolio" },
+        { "id": "d4", "title": "SUMMER 2026", "color": "sage", "image": "https://lh3.googleusercontent.com/d/1dmmgtegNpg_wB0fcobN1bAU-bois6_Gi=w1600", "brandId": "mondrian", "href": "#portfolio" },
+        { "id": "d5", "title": "MORIMOTO & F&B", "color": "pink", "image": "https://lh3.googleusercontent.com/d/1LYdKU_61egexO9yqdr4qOFx8x4vWSMYf=w1600", "brandId": "mondrian", "href": "#portfolio" }
+      ]
+    },
+    "flock": {
+      "stampText": "Simran",
+      "eyebrow": "Hospitality · Editorial · Doha",
+      "headlinePrefix": "Meet",
+      "headlineBold": "the",
+      "headlineSuffix": "journey",
+      "paragraph": "Eight years turning luxury hospitality into cultural moments — from pre-opening launches to +30% direct booking growth.",
+      "cards": [
+        { "id": "f1", "side": "left", "offset": "2.5vw", "top": "3%", "width": "14rem", "rotate": -4, "speed": 1, "image": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w1000", "label": "Mondrian 8", "labelRotate": -7, "isCaption": false },
+        { "id": "f2", "side": "left", "offset": "21vw", "top": "19%", "width": "11rem", "rotate": 3, "speed": 0.6, "image": "https://lh3.googleusercontent.com/d/1v6Ozt5rQubVWZJDGra5sIZh0P2SbqXu9=w1000", "label": "BEACH SET", "labelRotate": 0, "isCaption": true },
+        { "id": "f3", "side": "left", "offset": "3vw", "top": "33%", "width": "13rem", "rotate": 5, "speed": 1.3, "image": "https://lh3.googleusercontent.com/d/1TOqCM60OTy7y8vk0ocFVXvXJqFiPUARk=w1000", "label": "Festive", "labelRotate": 4, "isCaption": false },
+        { "id": "f4", "side": "left", "offset": "23vw", "top": "49%", "width": "13.5rem", "rotate": -3, "speed": 0.8, "image": "https://lh3.googleusercontent.com/d/1dfnhUrEJr-N0w6s8AKVHaVMccD0ryCZi=w1000", "label": "Summer", "labelRotate": -5, "isCaption": false },
+        { "id": "f5", "side": "left", "offset": "2vw", "top": "64%", "width": "11.5rem", "rotate": -6, "speed": 1.15, "image": "https://lh3.googleusercontent.com/d/1SWNPD8H_19UpHjjidF-S3QVmafLaAmee=w1000", "label": "VHS TEASER", "labelRotate": 0, "isCaption": true },
+        { "id": "f6", "side": "left", "offset": "20vw", "top": "79%", "width": "14rem", "rotate": 4, "speed": 0.7, "image": "https://lh3.googleusercontent.com/d/1ciuVsiSrKpkliVa7hZo7mb7YP861qgKb=w1000", "label": "Morimoto", "labelRotate": 6, "isCaption": false },
+        { "id": "f7", "side": "right", "offset": "3vw", "top": "2%", "width": "13.5rem", "rotate": 4, "speed": 0.75, "image": "https://lh3.googleusercontent.com/d/1zGHpHXnRVC9BOf8wRFFtt4PHoosEu2hO=w1000", "label": "Doha", "labelRotate": 5, "isCaption": false },
+        { "id": "f8", "side": "right", "offset": "22vw", "top": "17%", "width": "11rem", "rotate": -5, "speed": 1.25, "image": "https://lh3.googleusercontent.com/d/1A113XuYYI_69pbyqVxehWG1e8qLtrWUB=w1000", "label": "TAKE ONE", "labelRotate": 0, "isCaption": true },
+        { "id": "f9", "side": "right", "offset": "2.5vw", "top": "32%", "width": "14rem", "rotate": -3, "speed": 0.9, "image": "https://lh3.googleusercontent.com/d/1eIp5DsV-OXeGAT0PJAzPakLwS4iR4eih=w1000", "label": "Waldorf", "labelRotate": -6, "isCaption": false },
+        { "id": "f10", "side": "right", "offset": "23vw", "top": "48%", "width": "13rem", "rotate": 5, "speed": 1.4, "image": "https://lh3.googleusercontent.com/d/1WT8SkLBK7xd8EdOoQq8jEZTTNrb3DviU=w1000", "label": "Chedi", "labelRotate": 4, "isCaption": false },
+        { "id": "f11", "side": "right", "offset": "3vw", "top": "63%", "width": "11.5rem", "rotate": 6, "speed": 0.65, "image": "https://lh3.googleusercontent.com/d/1wc768_fiFNZi59jK2MECD6MHG-rEBfZh=w1000", "label": "GOLDEN HOUR", "labelRotate": 0, "isCaption": true },
+        { "id": "f12", "side": "right", "offset": "20vw", "top": "78%", "width": "14rem", "rotate": -4, "speed": 1.05, "image": "https://lh3.googleusercontent.com/d/18o_WfYFe8OtLWPnv4WyS21caLNP7cwTw=w1000", "label": "Kempinski", "labelRotate": -4, "isCaption": false }
+      ]
+    }
+  },
+  "brands": [
     {
-      "id": "m-head",
-      "type": "image",
-      "url": "/assets/img/headshot.jpg",
-      "name": "Headshot"
+      "id": "mondrian",
+      "name": "Mondrian Doha",
+      "shortName": "MONDRIAN",
+      "location": "West Bay Lagoon, Doha",
+      "role": "PR & Marketing Manager",
+      "period": "Sep 2024 — Present",
+      "highlight": "270-key luxury lifestyle hotel · 7 F&B concepts incl. Michelin-selected Morimoto · +30% direct bookings",
+      "badgeText": "CURRENT",
+      "accentColor": "#ef4a23",
+      "isFuture": false
     },
     {
-      "id": "m1",
-      "type": "video",
-      "url": "/assets/video/hero-global-campaign.mp4",
-      "name": "Hero — Global Campaign"
+      "id": "waldorf",
+      "name": "Waldorf Astoria Doha West Bay",
+      "shortName": "WALDORF ASTORIA",
+      "location": "West Bay, Doha",
+      "role": "Marketing & Communications Manager",
+      "period": "Jan — Sep 2024",
+      "highlight": "Soft-opening launch · Vogue, Travel + Leisure, Robb Report, Condé Nast Traveler · TAG Heuer partnership",
+      "badgeText": "2024",
+      "accentColor": "#1F3FB0",
+      "isFuture": false
     },
     {
-      "id": "m2",
-      "type": "video",
-      "url": "/assets/video/hero-on-set.mp4",
-      "name": "Hero — Live Activations"
+      "id": "chedi",
+      "name": "The Chedi Katara Hotel & Resort",
+      "shortName": "THE CHEDI",
+      "location": "Katara Cultural Village, Doha",
+      "role": "Assistant Marketing & PR Manager",
+      "period": "Jul 2022 — Jan 2024",
+      "highlight": "Pre-opening & FIFA World Cup 2022 VIP activations · 500+ media placements · 10,000+ followers in Year 1",
+      "badgeText": "2022–2024",
+      "accentColor": "#141110",
+      "isFuture": false
     },
     {
-      "id": "m3",
-      "type": "video",
-      "url": "/assets/video/hero-shop-qatar.mp4",
-      "name": "Hero — On Production"
+      "id": "kempinski",
+      "name": "Marsa Malaz Kempinski, The Pearl",
+      "shortName": "KEMPINSKI",
+      "location": "The Pearl, Doha",
+      "role": "Marketing & PR Executive",
+      "period": "Nov 2020 — Feb 2022",
+      "highlight": "12 F&B venues & Clarins Spa · Global Kempinski COVID-19 safety campaign standard",
+      "badgeText": "2020–2022",
+      "accentColor": "#8d6e3f",
+      "isFuture": false
     },
     {
-      "id": "m4",
-      "type": "video",
-      "url": "/assets/video/reel-f1.mp4",
-      "name": "Reel — F1"
-    },
-    {
-      "id": "m5",
-      "type": "video",
-      "url": "/assets/video/reel-psg.mp4",
-      "name": "Reel — PSG"
-    },
-    {
-      "id": "m6",
-      "type": "video",
-      "url": "/assets/video/reel-shoot.mp4",
-      "name": "Reel — Shoot"
-    },
-    {
-      "id": "m7",
-      "type": "video",
-      "url": "/assets/video/reel-press.mp4",
-      "name": "Reel — Press"
-    },
-    {
-      "id": "i1",
-      "type": "image",
-      "url": "/assets/img/vq-london-wtm-campaign-launch.jpg",
-      "name": "WTM London Launch"
-    },
-    {
-      "id": "i2",
-      "type": "image",
-      "url": "/assets/img/vq-campaign-launch-2021.jpg",
-      "name": "Campaign Launch 2021"
-    },
-    {
-      "id": "i3",
-      "type": "image",
-      "url": "/assets/img/vq-first-f1-in-qatar.jpg",
-      "name": "First F1 in Qatar"
-    },
-    {
-      "id": "i4",
-      "type": "image",
-      "url": "/assets/img/vq-f1-campaign-launch-2021.jpg",
-      "name": "F1 Campaign Launch"
-    },
-    {
-      "id": "i5",
-      "type": "image",
-      "url": "/assets/img/vq-psg-shoot.jpg",
-      "name": "PSG Shoot"
-    },
-    {
-      "id": "i6",
-      "type": "image",
-      "url": "/assets/img/vq-david-b.-campaign.jpg",
-      "name": "David Beckham Campaign"
-    },
-    {
-      "id": "i7",
-      "type": "image",
-      "url": "/assets/img/vq-l-arc-de-triomphe-activation-france.jpg",
-      "name": "L'Arc de Triomphe Activation"
-    },
-    {
-      "id": "i8",
-      "type": "image",
-      "url": "/assets/img/vq-larc-de-triomphe.jpg",
-      "name": "L'Arc de Triomphe"
-    },
-    {
-      "id": "i9",
-      "type": "image",
-      "url": "/assets/img/vq-larc-de-triomphe-influencers.jpg",
-      "name": "L'Arc de Triomphe Influencers"
-    },
-    {
-      "id": "i10",
-      "type": "image",
-      "url": "/assets/img/vq-led-ads-in-france.jpg",
-      "name": "LED Ads in France"
-    },
-    {
-      "id": "i11",
-      "type": "image",
-      "url": "/assets/img/vq-first-motogp-photoshoot-2021.jpg",
-      "name": "First MotoGP Photoshoot"
-    },
-    {
-      "id": "i12",
-      "type": "image",
-      "url": "/assets/img/vq-motogp-interview-maverick-vinales.jpg",
-      "name": "MotoGP — Maverick Viñales"
-    },
-    {
-      "id": "i13",
-      "type": "image",
-      "url": "/assets/img/vq-chefs-of-qatar.jpg",
-      "name": "Chefs of Qatar"
-    },
-    {
-      "id": "i14",
-      "type": "image",
-      "url": "/assets/img/vq-one-championship.jpg",
-      "name": "ONE Championship"
-    },
-    {
-      "id": "i15",
-      "type": "image",
-      "url": "/assets/img/vq-rcb-shoot-india.jpg",
-      "name": "RCB Shoot — India"
-    },
-    {
-      "id": "i16",
-      "type": "image",
-      "url": "/assets/img/vq-work-photoshoot.jpg",
-      "name": "Work Photoshoot"
-    },
-    {
-      "id": "i17",
-      "type": "image",
-      "url": "/assets/img/vq-shop-qatar.jpg",
-      "name": "Shop Qatar"
-    },
-    {
-      "id": "i18",
-      "type": "image",
-      "url": "/assets/img/icd-manko-launch.jpg",
-      "name": "Manko Launch"
-    },
-    {
-      "id": "i19",
-      "type": "image",
-      "url": "/assets/img/icd-manko-launch-p2.jpg",
-      "name": "Manko Launch 2"
-    },
-    {
-      "id": "i20",
-      "type": "image",
-      "url": "/assets/img/icd-awards.jpg",
-      "name": "ICD Awards"
-    },
-    {
-      "id": "i21",
-      "type": "image",
-      "url": "/assets/img/icd-magazine-feature.jpg",
-      "name": "Magazine Feature"
-    },
-    {
-      "id": "i22",
-      "type": "image",
-      "url": "/assets/img/icd-newspaper-feature.jpg",
-      "name": "Newspaper Feature"
-    },
-    {
-      "id": "i23",
-      "type": "image",
-      "url": "/assets/img/icd-insta-feature.jpg",
-      "name": "Instagram Feature"
-    },
-    {
-      "id": "i24",
-      "type": "image",
-      "url": "/assets/img/icd-colleague-training.jpg",
-      "name": "Colleague Training"
-    },
-    {
-      "id": "i25",
-      "type": "image",
-      "url": "/assets/img/icd-shoot-in-progress.jpg",
-      "name": "Shoot in Progress"
-    },
-    {
-      "id": "i26",
-      "type": "image",
-      "url": "/assets/img/icd-spa-awards.jpg",
-      "name": "Spa Awards"
+      "id": "ihg",
+      "name": "IHG — InterContinental Doha Beach & Spa",
+      "shortName": "INTERCONTINENTAL",
+      "location": "Doha, Qatar",
+      "role": "Future Chapter",
+      "period": "Upcoming",
+      "highlight": "Next-generation luxury beachfront hospitality, integrated communications & culinary storytelling",
+      "badgeText": "FUTURE",
+      "accentColor": "#1F3FB0",
+      "isFuture": true
     }
   ],
-  "pages": []
+  "shelf": [
+    {
+      "id": "mondrian-8",
+      "brandId": "mondrian",
+      "era": "Mondrian",
+      "title": "Mondrian Turns 8",
+      "subtitle": "EIGHT YEARS OF WONDER",
+      "tag": "ANNIVERSARY",
+      "year": "2025",
+      "genre": "Integrated Campaign",
+      "duration": "60s Film + Teasers",
+      "synopsis": "Retro VHS, cassette and Mondrian TV teasers celebrating eight iconic years in Doha — driving a 30% uplift in direct bookings across rooms and seven F&B venues.",
+      "credit": "Directed & led by Simran Kapoor · Mondrian Doha",
+      "coverImage": "https://lh3.googleusercontent.com/d/1rKz8D1rEuF4Uzxgn7g65hQKZn-UnDU-T=w1200",
+      "spineColor": "#ef4a23",
+      "spineTextColor": "#faf3e4",
+      "videoUrl": "https://drive.google.com/file/d/1S4LZdWUUd8xgqTfva6ZGquHJweGCqB1m/preview"
+    },
+    {
+      "id": "mondrian-beach",
+      "brandId": "mondrian",
+      "era": "Mondrian",
+      "title": "Mondrian Beach",
+      "subtitle": "SUN-DRENCHED ESCAPISM",
+      "tag": "SUMMER REEL",
+      "year": "2025",
+      "genre": "Resort Campaign",
+      "duration": "30s Master Cut",
+      "synopsis": "A golden-hour coastal campaign capturing poolside serenity, resort lifestyle and weekend staycation energy for Mondrian Doha's beach club.",
+      "credit": "Creative direction by Simran Kapoor · Mondrian Doha",
+      "coverImage": "https://lh3.googleusercontent.com/d/1XuTh6sCmdds7lakwKbVby5uxuSLzB-au=w1200",
+      "spineColor": "#8fc6e8",
+      "spineTextColor": "#141110",
+      "videoUrl": "https://drive.google.com/file/d/1oD8v9ux-0YU67OZGB8DsMOshjpv9LnrQ/preview"
+    },
+    {
+      "id": "mondrian-festive-26",
+      "brandId": "mondrian",
+      "era": "Mondrian",
+      "title": "Festive 2026",
+      "subtitle": "WHISPERED LAUGHTER",
+      "tag": "HOLIDAY FILM",
+      "year": "2026",
+      "genre": "Seasonal Luxury",
+      "duration": "60s Hero Film",
+      "synopsis": "Intimate suite moments, candlelit dining and celebratory warmth across Mondrian Doha's festive season programming and Michelin-selected Morimoto.",
+      "credit": "PR & Marketing Lead: Simran Kapoor · Mondrian Doha",
+      "coverImage": "https://lh3.googleusercontent.com/d/1TOqCM60OTy7y8vk0ocFVXvXJqFiPUARk=w1200",
+      "spineColor": "#ffd46e",
+      "spineTextColor": "#141110",
+      "videoUrl": "https://drive.google.com/file/d/15M36VLGL96vKdpUVNrbU5OLije0eJFxL/preview"
+    },
+    {
+      "id": "mondrian-summer-26",
+      "brandId": "mondrian",
+      "era": "Mondrian",
+      "title": "Summer 2026",
+      "subtitle": "WATER, QUEUE & WORK",
+      "tag": "SOCIAL SERIES",
+      "year": "2026",
+      "genre": "Digital Storytelling",
+      "duration": "Multi-Part Reels",
+      "synopsis": "Three-part vertical and widescreen social series blending architectural stillness with playful summer rituals inside Mondrian Doha.",
+      "credit": "Campaign Lead: Simran Kapoor · Ennismore",
+      "coverImage": "https://lh3.googleusercontent.com/d/1dmmgtegNpg_wB0fcobN1bAU-bois6_Gi=w1200",
+      "spineColor": "#b9c48a",
+      "spineTextColor": "#141110",
+      "videoUrl": "https://drive.google.com/file/d/1T4CP03-6jgy1ksnp1tnSoXDkb8KUI1Os/preview"
+    },
+    {
+      "id": "mondrian-festive-25",
+      "brandId": "mondrian",
+      "era": "Mondrian",
+      "title": "Festive 2025",
+      "subtitle": "MIDNIGHT AT MORIMOTO",
+      "tag": "F&B LAUNCH",
+      "year": "2025",
+      "genre": "Culinary & Editorial",
+      "duration": "Editorial Stills",
+      "synopsis": "High-contrast culinary editorial and seasonal F&B activations across seven dining concepts, aligning commercial targets with bold visual identity.",
+      "credit": "Directed by Simran Kapoor · Mondrian Doha",
+      "coverImage": "https://lh3.googleusercontent.com/d/1LYdKU_61egexO9yqdr4qOFx8x4vWSMYf=w1200",
+      "spineColor": "#f6a9c2",
+      "spineTextColor": "#141110",
+      "videoUrl": "https://drive.google.com/file/d/1oUEAgH2HiksYoO0bzDOJqQlsf1EojawZ/preview"
+    },
+    {
+      "id": "waldorf-launch",
+      "brandId": "waldorf",
+      "era": "Waldorf",
+      "title": "West Bay Soft Opening",
+      "subtitle": "TIMELESS LUXURY ARRIVES",
+      "tag": "PRE-OPENING",
+      "year": "2024",
+      "genre": "Brand Launch",
+      "duration": "Global PR Rollout",
+      "synopsis": "Led marketing communications for Waldorf Astoria West Bay's soft opening, securing features in Vogue, Condé Nast Traveler, Robb Report, Harper's Bazaar and Travel + Leisure.",
+      "credit": "Marketing & Comms Manager: Simran Kapoor",
+      "coverImage": "https://lh3.googleusercontent.com/d/1eIp5DsV-OXeGAT0PJAzPakLwS4iR4eih=w1200",
+      "spineColor": "#1F3FB0",
+      "spineTextColor": "#faf3e4",
+      "videoUrl": "https://drive.google.com/file/d/1WSbcHspGgnx2WSIJt3OhXIUXsktj9Px3/preview"
+    },
+    {
+      "id": "waldorf-tagheuer",
+      "brandId": "waldorf",
+      "era": "Waldorf",
+      "title": "TAG Heuer & Dining",
+      "subtitle": "HOROLOGY MEETS HAUTE CUISINE",
+      "tag": "PARTNERSHIP",
+      "year": "2024",
+      "genre": "Luxury Collaboration",
+      "duration": "VIP Showcase",
+      "synopsis": "Signature dining launch paired with a luxury-brand partnership with TAG Heuer, plus curated media and influencer familiarisation programmes.",
+      "credit": "Directed by Simran Kapoor · Waldorf Astoria",
+      "coverImage": "https://lh3.googleusercontent.com/d/1ciuVsiSrKpkliVa7hZo7mb7YP861qgKb=w1200",
+      "spineColor": "#141110",
+      "spineTextColor": "#faf3e4",
+      "videoUrl": ""
+    },
+    {
+      "id": "chedi-worldcup",
+      "brandId": "chedi",
+      "era": "Chedi",
+      "title": "Katara World Cup Launch",
+      "subtitle": "500+ MEDIA PLACEMENTS",
+      "tag": "PRE-OPENING",
+      "year": "2022",
+      "genre": "Global Event PR",
+      "duration": "Nov 2022 Launch",
+      "synopsis": "Core pre-opening team for The Chedi Katara Hotel & Resort during FIFA World Cup 2022 — delivering VIP activations and over 500 regional and international media placements.",
+      "credit": "Assistant Marketing & PR Manager: Simran Kapoor",
+      "coverImage": "https://lh3.googleusercontent.com/d/1WT8SkLBK7xd8EdOoQq8jEZTTNrb3DviU=w1200",
+      "spineColor": "#2b2623",
+      "spineTextColor": "#faf3e4",
+      "videoUrl": ""
+    },
+    {
+      "id": "chedi-social",
+      "brandId": "chedi",
+      "era": "Chedi",
+      "title": "Year One to 10K+",
+      "subtitle": "BRAND CHAMPION STORYTELLING",
+      "tag": "DIGITAL GROWTH",
+      "year": "2023",
+      "genre": "Social & Reputation",
+      "duration": "12-Month Growth",
+      "synopsis": "Built The Chedi Katara's digital voice from launch to 10,000+ organic followers in year one while overseeing website, OTA listings and guest reputation.",
+      "credit": "Simran Kapoor · The Chedi Katara",
+      "coverImage": "https://lh3.googleusercontent.com/d/1jIp68nAcR_xk6-ypKrasgOKoli8fKpkJ=w1200",
+      "spineColor": "#6D6A63",
+      "spineTextColor": "#faf3e4",
+      "videoUrl": ""
+    },
+    {
+      "id": "kempinski-pearl",
+      "brandId": "kempinski",
+      "era": "Kempinski",
+      "title": "12 Venues & Clarins Spa",
+      "subtitle": "THE PEARL ISLAND RESORT",
+      "tag": "RESORT PR",
+      "year": "2021",
+      "genre": "Hospitality & Wellness",
+      "duration": "Multi-Outlet",
+      "synopsis": "Directed photography, videography and integrated campaigns across 12 F&B destinations and Clarins Spa at Marsa Malaz Kempinski.",
+      "credit": "Marketing & PR Executive: Simran Kapoor",
+      "coverImage": "https://lh3.googleusercontent.com/d/18o_WfYFe8OtLWPnv4WyS21caLNP7cwTw=w1200",
+      "spineColor": "#8d6e3f",
+      "spineTextColor": "#faf3e4",
+      "videoUrl": ""
+    },
+    {
+      "id": "kempinski-global",
+      "brandId": "kempinski",
+      "era": "Kempinski",
+      "title": "Global Safety Standard",
+      "subtitle": "ADOPTED WORLDWIDE",
+      "tag": "BRAND STANDARD",
+      "year": "2020",
+      "genre": "Global Campaign",
+      "duration": "International",
+      "synopsis": "Conceptualised and produced a hospitality safety communications campaign that was adopted as a global brand standard across Kempinski properties worldwide.",
+      "credit": "Created by Simran Kapoor · Marsa Malaz Kempinski",
+      "coverImage": "https://lh3.googleusercontent.com/d/12glCEX0xvC8IttxJ8EP_SAWJcLNaKPL2=w1200",
+      "spineColor": "#c9a25e",
+      "spineTextColor": "#141110",
+      "videoUrl": ""
+    },
+    {
+      "id": "ihg-future",
+      "brandId": "ihg",
+      "era": "IHG Future",
+      "title": "InterContinental Doha",
+      "subtitle": "BEACH & SPA · NEXT CHAPTER",
+      "tag": "FUTURE VISION",
+      "year": "NEXT",
+      "genre": "Future Hospitality",
+      "duration": "Upcoming",
+      "synopsis": "Vision for IHG InterContinental Doha Beach & Spa: uniting coastal luxury, culinary storytelling and high-converting digital campaigns.",
+      "credit": "Future Chapter · Simran Kapoor",
+      "coverImage": "https://lh3.googleusercontent.com/d/14Ltckl8dfJ14eLXn109lyX6mHkmTl5pm=w1200",
+      "spineColor": "#1F3FB0",
+      "spineTextColor": "#faf3e4",
+      "videoUrl": ""
+    }
+  ]
 }

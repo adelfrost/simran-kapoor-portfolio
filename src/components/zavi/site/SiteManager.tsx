@@ -16,9 +16,15 @@ import { ContactEditor } from "./editors/ContactEditor";
 import { FooterEditor } from "./editors/FooterEditor";
 import { PagesEditor } from "./editors/PagesEditor";
 import { MediaEditor } from "./editors/MediaEditor";
+import { KolibrieEditor } from "./editors/KolibrieEditor";
+import { BrandsEditor } from "./editors/BrandsEditor";
+import { ShelfEditor } from "./editors/ShelfEditor";
 
 type SectionId =
   | "theme"
+  | "kolibrie"
+  | "brands"
+  | "shelf"
   | "nav"
   | "hero"
   | "ticker"
@@ -40,8 +46,11 @@ interface SectionDef {
 
 const SECTIONS: SectionDef[] = [
   { id: "theme", label: "Theme & SEO", icon: "◆" },
+  { id: "kolibrie", label: "Hero, Drops & Journey", icon: "✦" },
+  { id: "brands", label: "Hospitality Brands", icon: "◈" },
+  { id: "shelf", label: "VHS Campaign Shelf", icon: "►" },
   { id: "nav", label: "Navigation", icon: "≡" },
-  { id: "hero", label: "Hero", icon: "★" },
+  { id: "hero", label: "Hero Metadata", icon: "★" },
   { id: "ticker", label: "Ticker", icon: "↻" },
   { id: "about", label: "About", icon: "❝" },
   { id: "expertise", label: "Expertise", icon: "⊞" },
@@ -108,6 +117,18 @@ export default function SiteManager({ session, initialContent }: Props) {
     switch (active) {
       case "theme":
         return <ThemeEditor site={content.site} onChange={(v) => patch("site", v)} />;
+      case "kolibrie":
+        return content.kolibrie ? (
+          <KolibrieEditor kolibrie={content.kolibrie} onChange={(v) => patch("kolibrie", v)} />
+        ) : null;
+      case "brands":
+        return (
+          <BrandsEditor brands={content.brands || []} onChange={(v) => patch("brands", v)} />
+        );
+      case "shelf":
+        return (
+          <ShelfEditor shelf={content.shelf || []} onChange={(v) => patch("shelf", v)} />
+        );
       case "nav":
         return <NavEditor nav={content.nav} onChange={(v) => patch("nav", v)} />;
       case "hero":
@@ -146,7 +167,7 @@ export default function SiteManager({ session, initialContent }: Props) {
             ← Dashboard
           </a>
           <h1 className="mt-3 font-serif text-2xl text-[#ece7dd]">Live Site</h1>
-          <p className="text-[11px] text-[#7d766a]">Diana Ramirez</p>
+          <p className="text-[11px] text-[#7d766a]">Simran Kapoor</p>
         </div>
         <nav className="flex-1 overflow-y-auto px-3 py-4">
           {SECTIONS.map((s) => (

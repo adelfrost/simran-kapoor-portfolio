@@ -1,10 +1,11 @@
 [
   {
     "id": "usr_admin_001",
-    "email": "admin@zavi.build",
-    "passwordHash": "$2b$10$o/D0nH66xeqQkx9qfJiUnegx.pXzEzd8uMEVTT7fvMIr5p8TEwYpS",
+    "username": "simranK",
+    "email": "simrankapoor95@hotmail.com",
+    "passwordHash": "$2b$10$CQEX6kQ/k8dReN2v/F0hw.rWlJyrx7ktKqGwsoa8GYwEykjAqxbuO",
     "role": "admin",
-    "name": "Zavi Admin",
+    "name": "Simran Kapoor",
     "createdAt": "2026-01-01T00:00:00.000Z"
   }
 ]

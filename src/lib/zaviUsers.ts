@@ -21,6 +21,15 @@ export function findUserByEmail(email: string): ZaviUser | undefined {
   return readUsers().find(u => u.email.toLowerCase() === email.toLowerCase());
 }
 
+export function findUserByIdentifier(identifier: string): ZaviUser | undefined {
+  const q = identifier.trim().toLowerCase();
+  return readUsers().find(
+    u =>
+      (u.username && u.username.toLowerCase() === q) ||
+      u.email.toLowerCase() === q
+  );
+}
+
 export function findUserById(id: string): ZaviUser | undefined {
   return readUsers().find(u => u.id === id);
 }

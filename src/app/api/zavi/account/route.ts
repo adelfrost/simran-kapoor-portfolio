@@ -9,7 +9,7 @@ export async function GET(): Promise<NextResponse> {
   const user = findUserById(session.userId);
   if (!user) return NextResponse.json({ error: "User not found" }, { status: 404 });
 
-  return NextResponse.json({ id: user.id, name: user.name, email: user.email, role: user.role });
+  return NextResponse.json({ id: user.id, username: user.username || "", name: user.name, email: user.email, role: user.role });
 }
 
 export async function PUT(req: NextRequest): Promise<NextResponse> {
@@ -21,6 +21,7 @@ export async function PUT(req: NextRequest): Promise<NextResponse> {
 
   try {
     const body = (await req.json()) as {
+      username?: string;
       name?: string;
       email?: string;
       currentPassword?: string;
@@ -28,6 +29,10 @@ export async function PUT(req: NextRequest): Promise<NextResponse> {
     };
 
     const updates: Partial<typeof user> = {};
+
+    if (typeof body.username === "string" && body.username.trim() && body.username.trim() !== user.username) {
+      updates.username = body.username.trim();
+    }
 
     if (typeof body.name === "string" && body.name.trim()) {
       updates.name = body.name.trim();

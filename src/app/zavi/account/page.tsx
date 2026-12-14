@@ -15,5 +15,5 @@ export default async function ZaviAccountPage() {
   const user = findUserById(session.userId);
   if (!user) redirect("/zavi/login");
 
-  return <AccountClient initial={{ name: user.name, email: user.email, role: user.role }} />;
+  return <AccountClient initial={{ username: user.username || "", name: user.name, email: user.email, role: user.role }} />;
 }
