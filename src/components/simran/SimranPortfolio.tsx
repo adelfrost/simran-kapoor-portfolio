@@ -768,7 +768,7 @@ export default function SimranPortfolio({ data }: Props) {
           <path
             d="M43 259C296 11.5688 994 -3 922.994 498.259C851.988 999.517 281.229 1004.28 123 767C-35.2287 529.721 179 259 472 259C765 259 792 498.259 659 654C526 809.741 319 755 285 669.001C251 583.001 299 452 496 452C693 452 876.073 639.171 935 937.001"
             fill="none"
-            stroke="#ef4a23"
+            stroke="#1B4D3E"
             strokeWidth="0"
             strokeLinecap="round"
             strokeLinejoin="round"
@@ -872,12 +872,12 @@ export default function SimranPortfolio({ data }: Props) {
               <span className="k-arrow-box" aria-hidden="true">
                 <span className="k-arrow-track">
                   <span className="k-arrow-copy">
-                    <svg width="14" height="13" viewBox="0 0 14 13" fill="#faf3e4">
+                    <svg width="14" height="13" viewBox="0 0 14 13" fill="#FCE8EE">
                       <path d="M12.94 5.7 9.95 8 6.9 10.37l.84 1.86V0h-2.55v12.23l.85-1.86L3 8 0 5.7V9.05l6.47 4.95 6.47-4.95z" />
                     </svg>
                   </span>
                   <span className="k-arrow-copy k-arrow-copy-clone">
-                    <svg width="14" height="13" viewBox="0 0 14 13" fill="#faf3e4">
+                    <svg width="14" height="13" viewBox="0 0 14 13" fill="#FCE8EE">
                       <path d="M12.94 5.7 9.95 8 6.9 10.37l.84 1.86V0h-2.55v12.23l.85-1.86L3 8 0 5.7V9.05l6.47 4.95 6.47-4.95z" />
                     </svg>
                   </span>
@@ -952,7 +952,7 @@ export default function SimranPortfolio({ data }: Props) {
               {/* Rotating Tomato Sun Badge */}
               <div className="k-drops-badge" aria-hidden="true">
                 <svg viewBox="0 0 200 200" className="w-full h-full">
-                  <circle cx="100" cy="100" r="98" fill="#ef4a23" />
+                  <circle cx="100" cy="100" r="98" fill="#1B4D3E" />
                   <defs>
                     <path
                       id="kBadgeCircle"
@@ -960,7 +960,7 @@ export default function SimranPortfolio({ data }: Props) {
                     />
                   </defs>
                   <text
-                    fill="#faf3e4"
+                    fill="#FCE8EE"
                     fontFamily="Archivo, sans-serif"
                     fontWeight="800"
                     fontSize="24"
@@ -970,7 +970,7 @@ export default function SimranPortfolio({ data }: Props) {
                       {k.drops.badgeText}
                     </textPath>
                   </text>
-                  <g stroke="#faf3e4" strokeWidth="5" strokeLinecap="round" fill="none">
+                  <g stroke="#FCE8EE" strokeWidth="5" strokeLinecap="round" fill="none">
                     <circle cx="100" cy="100" r="17" />
                     <line x1="100" y1="68" x2="100" y2="75" />
                     <line x1="100" y1="125" x2="100" y2="132" />
@@ -996,12 +996,12 @@ export default function SimranPortfolio({ data }: Props) {
             <div className="k-flock-title-box" data-scroll-reveal-group="">
               <div className="k-flock-stamp" data-momentum="">
                 <svg viewBox="0 0 220 130" className="w-full h-auto">
-                  <ellipse cx="110" cy="65" rx="104" ry="58" fill="#faf3e4" stroke="#ef4a23" strokeWidth="10" />
+                  <ellipse cx="110" cy="65" rx="104" ry="58" fill="#FCE8EE" stroke="#1B4D3E" strokeWidth="10" />
                   <text
                     x="110"
                     y="80"
                     textAnchor="middle"
-                    fill="#ef4a23"
+                    fill="#1B4D3E"
                     fontFamily="Yellowtail, cursive"
                     fontSize="54"
                     transform="rotate(-8 110 65)"
@@ -1052,13 +1052,13 @@ export default function SimranPortfolio({ data }: Props) {
               <div className="flex flex-wrap items-center justify-center gap-3 mt-2" data-scroll-reveal="element">
                 <a
                   href={`mailto:${data.site.social.email}`}
-                  className="px-4 py-2 rounded-full bg-[#ef4a23] text-[#faf3e4] text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-opacity"
+                  className="px-4 py-2 rounded-full bg-[#1B4D3E] text-[#FCE8EE] text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-opacity"
                 >
                   {data.site.social.email}
                 </a>
                 <a
                   href={`tel:${data.site.social.whatsapp.replace(/\s+/g, "")}`}
-                  className="px-4 py-2 rounded-full border border-[#faf3e4]/30 text-[#faf3e4] text-xs font-bold uppercase tracking-wider hover:bg-[#faf3e4]/10 transition-colors"
+                  className="px-4 py-2 rounded-full border border-[#FCE8EE]/35 text-[#FCE8EE] text-xs font-bold uppercase tracking-wider hover:bg-[#FCE8EE]/10 transition-colors"
                 >
                   {data.site.social.whatsapp}
                 </a>
@@ -1107,10 +1107,10 @@ export default function SimranPortfolio({ data }: Props) {
         </section>
 
         {/* Minimal Footer */}
-        <footer className="bg-[#141110] text-[#faf3e4]/70 px-6 py-8 border-t border-[#faf3e4]/10 flex flex-wrap items-center justify-between gap-4 text-xs uppercase tracking-widest">
+        <footer className="bg-[#133122] text-[#FCE8EE]/75 px-6 py-8 border-t border-[#FCE8EE]/15 flex flex-wrap items-center justify-between gap-4 text-xs uppercase tracking-widest">
           <span>{data.footer.copy}</span>
           <span>{data.footer.note}</span>
-          <a href="/zavi" className="text-[#ffd46e] hover:underline">
+          <a href="/zavi" className="text-[#F8C8DC] hover:underline">
             Admin Login
           </a>
         </footer>

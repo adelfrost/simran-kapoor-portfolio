@@ -4,24 +4,24 @@
    ========================================================================== */
 
 html[data-kolibrie] {
-  --cream: #faf3e4;
-  --ink: #141110;
-  --tomato: #ef4a23;
-  --butter: #ffd46e;
-  --sky: #8fc6e8;
-  --pink: #f6a9c2;
-  --sage: #b9c48a;
-  --white: #ffffff;
-  --night: #141110;
+  --cream: #FCE8EE;
+  --ink: #133122;
+  --tomato: #1B4D3E;
+  --butter: #F8C8DC;
+  --sky: #A8CBB7;
+  --pink: #F4B6CE;
+  --sage: #2D6A4F;
+  --white: #FFF8FA;
+  --night: #133122;
   --page: var(--cream);
 
-  /* Leon Vasari VHS tokens */
-  --vhs-paper: #EDEBE6;
-  --vhs-sheet: #F4F2ED;
-  --vhs-ink: #141414;
-  --vhs-muted: #6D6A63;
-  --vhs-cobalt: #1F3FB0;
-  --vhs-rule: rgba(20, 20, 20, 0.9);
+  /* Shelf tokens (Baby Pink & Forest Green) */
+  --vhs-paper: #F9E6EC;
+  --vhs-sheet: #FDF2F6;
+  --vhs-ink: #133122;
+  --vhs-muted: #4A6B5D;
+  --vhs-cobalt: #1B4D3E;
+  --vhs-rule: rgba(19, 49, 34, 0.88);
   --vhs-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --H: min(46vh, 31vw);
 
@@ -633,8 +633,8 @@ html[data-kolibrie] .line {
 }
 .k-brand-card {
   position: relative;
-  background: #FAF8F4;
-  border: 1px solid rgba(20, 20, 20, 0.14);
+  background: #FFF6F9;
+  border: 1px solid rgba(19, 49, 34, 0.16);
   padding: 1.4rem 1.25rem;
   text-align: left;
   cursor: pointer;
@@ -1080,7 +1080,7 @@ html[data-kolibrie] .line {
 .k-flock-photo {
   aspect-ratio: 4 / 5;
   width: 100%;
-  background: #e9dcc6;
+  background: #F3D5E0;
   overflow: hidden;
   border-radius: 0.25rem;
   box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.25);

@@ -28,7 +28,7 @@ function BrandLogo({ brand }: { brand: HospitalityBrand }) {
       return (
         <svg viewBox="0 0 180 40" className="h-7 w-auto" fill="none" aria-label="Mondrian Doha">
           <rect x="2" y="6" width="12" height="28" stroke="currentColor" strokeWidth="2" />
-          <rect x="14" y="6" width="14" height="14" fill="#ef4a23" />
+          <rect x="14" y="6" width="14" height="14" fill="#1B4D3E" />
           <rect x="14" y="20" width="14" height="14" stroke="currentColor" strokeWidth="2" />
           <text x="38" y="25" fill="currentColor" fontFamily="Archivo, sans-serif" fontWeight="800" fontSize="15" letterSpacing="0.16em">
             MONDRIAN
@@ -502,7 +502,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
       <div className="k-brands-bridge">
         <div className="k-brands-header">
           <div>
-            <p className="vhs-lbl text-[#1F3FB0] mb-2">HOSPITALITY PORTFOLIO · DOHA, QATAR</p>
+            <p className="vhs-lbl text-[#1B4D3E] mb-2">HOSPITALITY PORTFOLIO · DOHA, QATAR</p>
             <h2 className="k-section-h2" style={{ fontSize: "clamp(2.4rem, 4.5vw, 4.5rem)" }}>
               Properties &amp; <span className="k-alt-word">campaigns</span>
             </h2>
@@ -787,11 +787,11 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
           </button>
 
           <div className="vhs-detail-left">
-            <p className="vhs-lbl text-[#1F3FB0]">
+            <p className="vhs-lbl text-[#1B4D3E]">
               {activeFilm.subtitle} / {activeFilm.tag}
             </p>
             <h2 className="vhs-detail-title">{activeFilm.title}</h2>
-            <p className="vhs-lbl text-[#6D6A63]">
+            <p className="vhs-lbl text-[#4A6B5D]">
               {activeFilm.year} / {activeFilm.genre} / {activeFilm.duration}
             </p>
             <p className="vhs-detail-synopsis">{activeFilm.synopsis}</p>
