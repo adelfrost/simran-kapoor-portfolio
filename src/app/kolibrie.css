@@ -778,7 +778,7 @@ html[data-kolibrie] .line {
   height: 0;
   transform-style: preserve-3d;
   will-change: transform;
-  cursor: pointer;
+  pointer-events: none;
 }
 .vhs-face {
   position: absolute;
@@ -806,6 +806,8 @@ html[data-kolibrie] .line {
   align-items: center;
   padding: 12px 4px;
   border: 1px solid rgba(20, 20, 20, 0.18);
+  cursor: pointer;
+  pointer-events: auto;
 }
 .vhs-cover {
   width: var(--d);
@@ -814,6 +816,8 @@ html[data-kolibrie] .line {
   box-shadow: 0 30px 60px -28px rgba(20, 16, 10, 0.55);
   background: #141110;
   border: 1px solid rgba(20, 20, 20, 0.2);
+  cursor: pointer;
+  pointer-events: auto;
 }
 .vhs-play-ring {
   position: absolute;
@@ -947,9 +951,12 @@ html[data-kolibrie] .line {
   color: var(--vhs-ink);
   display: grid;
   grid-template-columns: 1fr 1fr;
+  align-content: start;
   gap: 4vw;
-  padding: 110px 6vw 56px 7vw;
+  padding: 110px 6vw 80px 7vw;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 .vhs-detail[data-open="false"] {
   visibility: hidden;

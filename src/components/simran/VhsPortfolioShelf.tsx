@@ -144,6 +144,18 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
 
   useEffect(() => {
     stateRef.current.isOpen = detailOpen;
+    const lenis = (window as unknown as { __simranLenis?: { stop?: () => void; start?: () => void } }).__simranLenis;
+    if (detailOpen) {
+      lenis?.stop?.();
+      document.body.style.overflow = "hidden";
+    } else {
+      lenis?.start?.();
+      document.body.style.overflow = "";
+    }
+    return () => {
+      lenis?.start?.();
+      document.body.style.overflow = "";
+    };
   }, [detailOpen]);
 
   // Measure --H from probe
@@ -395,8 +407,14 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
 
         const spineEl = el.querySelector(".vhs-spine") as HTMLElement | null;
         const coverEl = el.querySelector(".vhs-cover") as HTMLElement | null;
-        if (spineEl) spineEl.style.setProperty("--shade", (o * 0.55).toFixed(3));
-        if (coverEl) coverEl.style.setProperty("--shade", ((1 - o) * 0.5).toFixed(3));
+        if (spineEl) {
+          spineEl.style.setProperty("--shade", (o * 0.55).toFixed(3));
+          spineEl.style.pointerEvents = o > 0.5 ? "none" : "auto";
+        }
+        if (coverEl) {
+          coverEl.style.setProperty("--shade", ((1 - o) * 0.5).toFixed(3));
+          coverEl.style.pointerEvents = o > 0.5 ? "auto" : "none";
+        }
       }
 
       // Play ring
@@ -445,7 +463,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
       st.my = e.clientY;
       if (st.dragging) {
         const dx = e.clientX - st.dragStartX;
-        if (Math.abs(dx) > 5) st.didDrag = true;
+        if (Math.abs(dx) > 10) st.didDrag = true;
         st.T = st.dragStartT - dx / Math.max(1, st.ws + st.gap);
       }
     };
@@ -754,6 +772,7 @@ export default function VhsPortfolioShelf({ brands, items }: Props) {
         <div
           ref={detailRef}
           className="vhs-detail"
+          data-lenis-prevent=""
           data-open={detailOpen ? "true" : "false"}
           role="dialog"
           aria-modal="true"

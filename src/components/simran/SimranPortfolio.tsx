@@ -144,6 +144,7 @@ export default function SimranPortfolio({ data }: Props) {
       // 6.1 Lenis smooth scroll
       if (!reduced && w.Lenis) {
         lenisInstance = new w.Lenis({ lerp: 0.165, wheelMultiplier: 1.25 });
+        (window as any).__simranLenis = lenisInstance;
         lenisInstance?.on("scroll", () => ScrollTrigger?.update());
         tickerFn = (time: number) => lenisInstance?.raf(time * 1000);
         gsap.ticker.add(tickerFn);
