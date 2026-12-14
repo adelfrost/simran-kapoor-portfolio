@@ -41,8 +41,11 @@ export default function ZaviLoginPage() {
         {/* Logo */}
         <div className="text-center mb-10">
           <h1 className="font-display italic text-[#b8935a] text-5xl">Zavi</h1>
-          <p className="font-sans text-[rgba(245,240,230,0.50)] text-sm mt-2 tracking-widest uppercase">
-            Website Builder
+          <p className="font-sans text-[rgba(245,240,230,0.60)] text-xs mt-2 tracking-widest uppercase">
+            Zavi Computer Software / Dev
+          </p>
+          <p className="font-sans text-[rgba(245,240,230,0.40)] text-[11px] mt-1 tracking-wider">
+            Contact @Adel_naufer
           </p>
         </div>
 

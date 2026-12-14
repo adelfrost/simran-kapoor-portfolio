@@ -64,7 +64,12 @@ export default function ZaviDashboardClient({ session, sites: initialSites }: Pr
       <header className="bg-[#111008] border-b border-white/[0.05] px-8 py-4">
         <div className="max-w-[1280px] mx-auto flex items-center justify-between">
           <div className="flex items-center gap-8">
-            <span className="font-display italic text-[#b8935a] text-2xl">Zavi</span>
+            <div className="flex flex-col">
+              <span className="font-display italic text-[#b8935a] text-2xl leading-none">Zavi</span>
+              <span className="font-sans text-[10px] text-[rgba(245,240,230,0.45)] tracking-wider mt-0.5">
+                Zavi Computer Software / Dev · Contact @Adel_naufer
+              </span>
+            </div>
             <nav className="hidden md:flex gap-6">
               <a href="/zavi/dashboard" className="font-sans text-[13px] text-[#f5f0e6] font-medium">
                 Dashboard
